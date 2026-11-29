@@ -498,5 +498,23 @@
     "video_id": "9qGe0b8zbJ8",
     "privacy": "public",
     "uploaded_at": "2026-11-28T12:25:02+00:00"
+  },
+  {
+    "number": 31,
+    "key": "compare:Indonesia|Mexico",
+    "format": "compare",
+    "countries": [
+      "Indonesia",
+      "Mexico"
+    ],
+    "date": "2026-11-29",
+    "title": "[31] Indonesia or Mexico? The answer will surprise you 🌍",
+    "title_style": "compare_surprise",
+    "ending": "short_tail",
+    "teaser": null,
+    "answer": "Mexico is about 1.1× bigger (1.96 million km² vs 1.86 million km²).",
+    "video_id": "aYzdAi0xm4o",
+    "privacy": "public",
+    "uploaded_at": "2026-11-29T00:25:25+00:00"
   }
 ]

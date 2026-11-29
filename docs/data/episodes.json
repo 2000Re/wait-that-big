@@ -553,5 +553,24 @@
    "753,000 km² ÷ 43,000 km² ≈ 18"
   ],
   "image": "img/30-how-many-denmarks-fit-inside-zambia.jpg"
+ },
+ {
+  "number": 31,
+  "slug": "31-indonesia-or-mexico-which-is-bigger",
+  "format": "compare",
+  "video_id": "aYzdAi0xm4o",
+  "uploaded_at": "2026-11-29T00:25:25+00:00",
+  "question": "Indonesia or Mexico: which is bigger?",
+  "choices": [
+   "Indonesia",
+   "Mexico"
+  ],
+  "answer": 1,
+  "result": "Mexico is about 1.1× bigger!",
+  "details": [
+   "Mexico: 1.96 million km²",
+   "Indonesia: 1.86 million km²"
+  ],
+  "image": "img/31-indonesia-or-mexico-which-is-bigger.jpg"
  }
 ]
