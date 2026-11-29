@@ -214,6 +214,7 @@ def main():
                 raise SystemExit(f"{fmt} の出せるお題がもうありません")
         print("お題:", c["key"])
         c["number"] = number                      # 言い回しを番号で回す(episodes.vary)
+        E.CURRENT = c
         if teaser:
             c["teaser"] = {"outro": f"That was round {teaser[3]}. Want {rest} more? Tap the link to play the full "
                                     "challenge!"}
@@ -233,6 +234,8 @@ def main():
         raise SystemExit("お題を6回選び直しても動画を作れませんでした")
 
     title, title_style = titles.choose(c["format"], info["title_vals"], history)
+    if req and len(title) + 11 <= 96:            # リクエストの回は題名でも分かるように(コメントすれば出る、と伝える)
+        title = f"You asked! {title}"
     meta = {
         "number": number,
         "key": c["key"],

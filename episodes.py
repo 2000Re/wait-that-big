@@ -18,7 +18,9 @@ from media import W, H
 
 TAIL = 0.4          # 最後の読み上げのあとの間(秒)。以前は 1.0(2026-11-21 に短くした。くり返し再生につなげやすく)
 MAP_BOX = (40, 470, W - 40, 1390)     # 地図の主役を収める範囲(下は答えの帯のために空ける)
-KICKER = "TRUE SIZE"
+KICKER = "TRUE SIZE · REAL AREA DATA"   # 2026-11-28〜 本当の面積のデータで比べていることを出す(雑な地図の競合と差をつける)
+REQUEST_KICKER = "REQUESTED BY VIEWERS"  # コメントのリクエストの回(viewer_requests.py)は、最初からそう見せる
+CURRENT = {}                             # 今作っている回(make_short.py が入れる)。header() がリクエストの回か見る
 OUTRO = {"compare": "Which pair should we test next?", "fit": "What should we compare next?",
          "overlay": "Which country should we move next?"}
 
@@ -87,6 +89,8 @@ def header(title, kicker=KICKER):
     lines, fnt = M.fit_lines(title, M.SANS_BOLD, W - 120, [64, 58, 54, 50])
     tl = M.text_layer(lines, fnt, M.WHITE, spacing=1.1)
     pill_y = max(262, TITLE_Y + tl.height - 2)
+    if CURRENT.get("requested"):
+        kicker = REQUEST_KICKER
     return M.text_layer([kicker], M.font(M.SANS_BOLD, 30), M.GOLD), tl, pill_y, pill_y + 112
 
 
