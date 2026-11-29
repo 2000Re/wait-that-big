@@ -71,6 +71,17 @@ def vary(c, key, **kw):
     return t[:1].upper() + t[1:]
 
 
+# 面積の数え方の注記(2026-11-29〜)。デンマークの面積は本土だけ(グリーンランド・フェロー諸島を除く。
+# Natural Earth でも別の地域)。「グリーンランドもデンマークの一部だから間違い」というコメントがあったので、明記する
+AREA_NOTES = {"Denmark": "Denmark = mainland Denmark only (not counting Greenland or the Faroe Islands)"}
+NOTE = ""            # 今の回の注記(make_short.py が入れる)。画面の下の出典の行の上に出す
+NOTE_SHIFT = 28
+
+
+def credit_lines(text):
+    return [NOTE, text] if NOTE else [text]
+
+
 def place_name(ne_name):
     """画面に出す国名と、読み上げる国名。"""
     if ne_name in K.C:
@@ -146,7 +157,7 @@ def compare(c, tts, out, rng):
     big = M.text_layer(big_lines, big_font, M.GOLD + (255,), shadow=230)
     stats = M.text_layer([f"{sb}  {fmt_area(area_b)}", f"{sa}  {fmt_area(area_a)}"], M.font(M.SANS_BOLD, 36),
                          (235, 235, 235, 255), shadow=220)
-    credit = M.text_layer([M.CREDIT], M.font(M.SANS, 22), (170, 180, 200, 230), shadow=160)
+    credit = M.text_layer(credit_lines(M.CREDIT), M.font(M.SANS, 22), (170, 180, 200, 230), shadow=160)
     band_h = 110 + 70 * len(big_lines)
 
     def frame(t):
@@ -171,7 +182,7 @@ def compare(c, tts, out, rng):
             img.alpha_composite(M.with_alpha(big, rr), (0, 1430))
             if t >= at["why"]:
                 img.alpha_composite(M.with_alpha(stats, M.ease((t - at["why"]) / 0.4)), (0, 1430 + 70 * len(big_lines) + 30))
-        img.alpha_composite(credit, (0, 1850))
+        img.alpha_composite(credit, (0, 1850 - NOTE_SHIFT * bool(NOTE)))
         return img
 
     M.render(out / "video.mp4", wav, end, frame)
@@ -288,7 +299,7 @@ def fit(c, tts, out, rng):
     big_txt = M.text_layer([f"About {n} {plural}!"], M.font(M.SANS_BOLD, 70), M.GOLD + (255,), shadow=230)
     note = M.text_layer([f"by area: {sb} {fmt_area(area_b)} ÷ {ss} {fmt_area(area_s)}"], M.font(M.SANS, 28),
                         (220, 225, 235, 255), shadow=200)
-    credit = M.text_layer([M.CREDIT], M.font(M.SANS, 22), (170, 180, 200, 230), shadow=160)
+    credit = M.text_layer(credit_lines(M.CREDIT), M.font(M.SANS, 22), (170, 180, 200, 230), shadow=160)
     centers = [(sum(x for p in cp for x, _ in p) / sum(len(p) for p in cp),
                 sum(y for p in cp for _, y in p) / sum(len(p) for p in cp)) for cp in copies]
 
@@ -327,7 +338,7 @@ def fit(c, tts, out, rng):
             M.band(img, 1430, 1610, rr)
             img.alpha_composite(M.with_alpha(big_txt, rr), (0, 1440))
             img.alpha_composite(M.with_alpha(note, rr), (0, 1545))
-        img.alpha_composite(credit, (0, 1850))
+        img.alpha_composite(credit, (0, 1850 - NOTE_SHIFT * bool(NOTE)))
         return img
 
     M.render(out / "video.mp4", wav, end, frame)
@@ -415,7 +426,7 @@ def overlay(c, tts, out, rng):
     region_title = c["region"][:1].upper() + c["region"][1:] if not c["region"].startswith("the ") else c["region"]
     kicker, title, _, _ = header(f"What if {sm} were in {region_title}?")
     f_lab, f_km = M.font(M.SANS_BOLD, 44), M.font(M.SANS_BOLD, 64)
-    credit = M.text_layer([M.CREDIT + " · same size on the globe"], M.font(M.SANS, 22), (170, 180, 200, 230), shadow=160)
+    credit = M.text_layer(credit_lines(M.CREDIT + " · same size on the globe"), M.font(M.SANS, 22), (170, 180, 200, 230), shadow=160)
     pa, pb = view.xy(*p), view.xy(*q)
 
     def label(d, xy, text, r, above):
@@ -451,7 +462,7 @@ def overlay(c, tts, out, rng):
         if rk > 0:
             M.band(img, 1725, 1835, rk, x0=170, x1=W - 170)
             ImageDraw.Draw(img).text((W / 2, 1780), f"≈ {km:,} km", font=f_km, fill=M.GOLD + (int(255 * rk),), anchor="mm")
-        img.alpha_composite(credit, (0, 1862))
+        img.alpha_composite(credit, (0, 1862 - NOTE_SHIFT * bool(NOTE)))
         return img
 
     M.render(out / "video.mp4", wav, end, frame)
@@ -575,7 +586,7 @@ def space(c, tts, out, rng):
     win = 0 if body_wins else 1
     right = M.pill([bs_label, cs][win], [color, M.MOVER][win], w=460, glow=True, dot=True)
     f_lab, f_sub = M.font(M.SANS_BOLD, 40), M.font(M.SANS, 26)
-    credit = M.text_layer(["Sizes: NASA · Map: Natural Earth (public domain) · same scale"], M.font(M.SANS, 22),
+    credit = M.text_layer(credit_lines("Sizes: NASA · Map: Natural Earth (public domain) · same scale"), M.font(M.SANS, 22),
                           (170, 180, 200, 230), shadow=160)
 
     def measure(d, cx, y, km_, col, a, label):
@@ -631,7 +642,7 @@ def space(c, tts, out, rng):
             else:
                 img.alpha_composite(M.with_alpha(pl, 1 - 0.6 * rr), (px, pill_y))
         M.timer_bar(img, t, 0.0, reveal, y=timer_y)
-        img.alpha_composite(credit, (0, 1860))
+        img.alpha_composite(credit, (0, 1860 - NOTE_SHIFT * bool(NOTE)))
         return img
 
     M.render(out / "video.mp4", wav, end, frame)
@@ -714,7 +725,7 @@ def shape(c, tts, out, rng):
     fact_txt = (f"About the same size as {K.spoken(twin)}" if twin else f"About {fmt_area(area)}")
     fact_l = M.text_layer([fact_txt], M.font(M.SANS_BOLD, 44), M.GOLD + (255,), shadow=230)
     area_l = M.text_layer([f"{cs}: {fmt_area(area)}"], M.font(M.SANS, 30), (225, 230, 240, 255), shadow=200)
-    credit = M.text_layer([M.CREDIT], M.font(M.SANS, 22), (170, 180, 200, 230), shadow=160)
+    credit = M.text_layer(credit_lines(M.CREDIT), M.font(M.SANS, 22), (170, 180, 200, 230), shadow=160)
 
     def frame(t):
         u = M.ease((t - morph[0]) / (morph[1] - morph[0]))
@@ -748,7 +759,7 @@ def shape(c, tts, out, rng):
             M.band(img, 1450, 1610, rf)
             img.alpha_composite(M.with_alpha(fact_l, rf), (0, 1462))
             img.alpha_composite(M.with_alpha(area_l, rf), (0, 1540))
-        img.alpha_composite(credit, (0, 1850))
+        img.alpha_composite(credit, (0, 1850 - NOTE_SHIFT * bool(NOTE)))
         return img
 
     M.render(out / "video.mp4", wav, end, frame)
@@ -844,7 +855,7 @@ def space_area(c, tts, out, rng):
     win = 0 if body_wins else 1
     right = M.pill([bs_label, cs][win], [color, M.MOVER][win], w=460, glow=True, dot=True)
     f_lab, f_sub = M.font(M.SANS_BOLD, 40), M.font(M.SANS, 26)
-    credit = M.text_layer(["Sizes: NASA · Areas: CIA World Factbook · Map: Natural Earth · same scale"],
+    credit = M.text_layer(credit_lines("Sizes: NASA · Areas: CIA World Factbook · Map: Natural Earth · same scale"),
                           M.font(M.SANS, 22), (170, 180, 200, 230), shadow=160)
     h_fill = _fill_height(RF, min(f, 1.0))
     extra_r = RF * math.sqrt(max(0.0, f - 1))        # あふれた分(面積が同じ円)
@@ -940,7 +951,7 @@ def space_area(c, tts, out, rng):
             else:
                 img.alpha_composite(M.with_alpha(pl, 1 - 0.6 * rr), (px, pill_y))
         M.timer_bar(img, t, 0.0, reveal, y=timer_y)
-        img.alpha_composite(credit, (0, 1860))
+        img.alpha_composite(credit, (0, 1860 - NOTE_SHIFT * bool(NOTE)))
         return img
 
     M.render(out / "video.mp4", wav, end, frame)
