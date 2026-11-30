@@ -608,5 +608,24 @@
    "1.56 million km² ÷ 208,000 km² ≈ 8"
   ],
   "image": "img/33-how-many-belaruses-fit-inside-mongolia.jpg"
+ },
+ {
+  "number": 34,
+  "slug": "34-rhea-s-whole-surface-or-australia-which-is-bigger",
+  "format": "space_area",
+  "video_id": "WG2QrfkTT44",
+  "uploaded_at": "2026-11-30T12:25:14+00:00",
+  "question": "Rhea's whole surface or Australia: which is bigger?",
+  "choices": [
+   "Rhea",
+   "Australia"
+  ],
+  "answer": 1,
+  "result": "Australia is bigger!",
+  "details": [
+   "Rhea (a moon of Saturn): whole surface about 7.3 million km² (about 1,500 km across)",
+   "Australia: about 7.7 million km² (total area)"
+  ],
+  "image": "img/34-rhea-s-whole-surface-or-australia-which-is-bigger.jpg"
  }
 ]
