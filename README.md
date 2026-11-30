@@ -95,7 +95,7 @@ python make_short.py --tts dummy --key "fit:Australia|Japan" --history /tmp/none
 
 自動化(`.github/workflows/longform.yml`):
 
-- 毎週土曜 21:44 JST ごろ GitHub の定期実行で作り、日曜 9:44 JST に予約公開する。**リポジトリ変数 `LONGFORM_AUTO` が `true` のときだけ**
+- 毎週金曜 21:44 JST ごろ GitHub の定期実行で作り、日曜 9:44 JST に予約公開する。**リポジトリ変数 `LONGFORM_AUTO` が `true` のときだけ**
   (最初は Actions → longform → Run workflow で手動で試し、良ければ `true` にする)
 - 手動実行の公開設定は既定で `unlisted`。`dry_run` にすると、投稿せずに Artifacts から動画だけ確認できる
 - 失敗したら Issue(ラベル `longform-failure`、トークン失効なら `token-invalid`)
@@ -277,8 +277,8 @@ Shorts は最後まで見られると頭からくり返される。くり返し�
 
 ## 通常動画の予約投稿(2026-11-24〜、`longform.scheduled_publish`)
 
-通常動画は、前日の土曜 21:44 JST ごろに GitHub の定期実行で作って非公開で上げ、日曜 9:44 JST に YouTube が公開する(YouTube Data API の `publishAt`)。
-GitHub の定期実行は数時間遅れることがあるので、公開の12時間前に作っている(経緯: 2026-11-24 に予約投稿を始め、11-26 に作るのを前日に早め、11-28 に公開を 19:13 から朝 8:13 に、11-30 に今の曜日と時刻に変更)。
+通常動画は、前々日の金曜 21:44 JST ごろに GitHub の定期実行で作って非公開で上げ、日曜 9:44 JST に YouTube が公開する(YouTube Data API の `publishAt`)。
+GitHub の定期実行は数時間遅れることがあるので、公開の36時間前に作っている(経緯: 2026-11-24 に予約投稿を始め、11-26 に作るのを前日に早め、11-28 に公開を 19:13 から朝 8:13 に、11-30 に今の曜日と時刻に変更し、作るのを前々日にした)。
 
 - 定期実行が遅れて、公開の時刻の10分前を過ぎていたら、すぐ公開する。日付をまたいで遅れたときも、来週にはせずすぐ公開する
 - 投稿記録(`longform_history.json`)の `publish_at` に公開の時刻が入る。Shorts の説明欄のリンクと予告編の Short は、
