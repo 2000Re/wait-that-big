@@ -95,7 +95,7 @@ python make_short.py --tts dummy --key "fit:Australia|Japan" --history /tmp/none
 
 自動化(`.github/workflows/longform.yml`):
 
-- 毎週土曜 19:13 JST ごろ、GitHub の定期実行で動く。**リポジトリ変数 `LONGFORM_AUTO` が `true` のときだけ**
+- 毎週金曜 10:13 JST ごろ GitHub の定期実行で作り、土曜 8:13 JST に予約公開する。**リポジトリ変数 `LONGFORM_AUTO` が `true` のときだけ**
   (最初は Actions → longform → Run workflow で手動で試し、良ければ `true` にする)
 - 手動実行の公開設定は既定で `unlisted`。`dry_run` にすると、投稿せずに Artifacts から動画だけ確認できる
 - 失敗したら Issue(ラベル `longform-failure`、トークン失効なら `token-invalid`)
@@ -147,7 +147,7 @@ YouTube のチャンネルは Painted When? と同じ Google アカウント(ブ
    - URL: `https://api.github.com/repos/2000Re/wait-that-big/actions/workflows/post.yml/dispatches`(POST)
    - ヘッダー: `Authorization: Bearer <このリポジトリの Actions に書き込める fine-grained token>`、`Accept: application/vnd.github+json`
    - 本文: `{"ref":"main","inputs":{"scheduled":"true"}}`
-   - 時刻(Asia/Tokyo): 9:23・12:23 と、取りこぼし用に 30分後の 9:53・12:53(crontab 形式で `23,53 9,12 * * *`)。視聴者はアメリカが最も多い(約35%)ので、米国東部の夜(19:23・22:23)に当たる時刻にしている。1日2本を超える分と、前の投稿から1.5時間以内の分は自動でスキップする
+   - 時刻は毎日 **9:23・21:23**(日本時間)と、取りこぼし用に30分後(cron 式 `23,53 9,21 * * *`、タイムゾーン Asia/Tokyo)。4チャンネルの割り振りと経緯は下の「投稿時刻」の表を参照。先の回が成功していれば、予備の回は posted_today.py が止める
 
 手動で試すときは Actions → post → Run workflow(`dry_run` で動画だけ作る、`privacy` で公開設定)。
 失敗すると Issue が立つ(リフレッシュトークンが無効になったときは `token-invalid`)。
@@ -277,10 +277,8 @@ Shorts は最後まで見られると頭からくり返される。くり返し�
 
 ## 通常動画の予約投稿(2026-11-24〜、`longform.scheduled_publish`)
 
-2026-11-26 から、作るのを前日の金曜 10:13 UTC(19:13 JST)ごろに早めた(11/25 の Painted When? #2 は、定期実行が8時間半遅れて予約の20分前にやっと上がったため)。公開は今までどおり当日 19:13 JST。
-
-GitHub の定期実行は数時間遅れることがあるので、通常動画は土曜 1:13 UTC(10:13 JST)ごろに作って非公開で上げ、
-土曜 19:13 JST に YouTube が公開する(YouTube Data API の `publishAt`)。
+通常動画は、前日の金曜 1:13 UTC(10:13 JST)ごろに GitHub の定期実行で作って非公開で上げ、土曜 8:13 JST(アメリカ東部の前日の夜 18:13)に YouTube が公開する(YouTube Data API の `publishAt`)。
+GitHub の定期実行は数時間遅れることがあるので、丸1日近く早めに作っている(経緯: 2026-11-24 に予約投稿を始め、11-26 に作るのを前日に早め、11-28 に公開を 19:13 から朝 8:13 に変更)。
 
 - 定期実行が遅れて、公開の時刻の10分前を過ぎていたら、すぐ公開する。日付をまたいで遅れたときも、来週にはせずすぐ公開する
 - 投稿記録(`longform_history.json`)の `publish_at` に公開の時刻が入る。Shorts の説明欄のリンクと予告編の Short は、
@@ -308,7 +306,6 @@ stats.md の「視聴者の国」で、アメリカ 52%・インドネシア 14%
 足した国はなじみの薄い国も多く、お題の候補の2/3を占めるので、出る割合を少し抑える(`catalog.NEWER_WEIGHT` = 0.75)。
 リクエストで指定されたときは、この重みに関係なく出る。コメントでの言い方(Burma・UAE・Ivory Coast など)も見分ける。
 
-通常動画の公開は、2026-11-28 から土曜 8:13 JST(アメリカ東部の前日の夜 18:13)。作るのは前日の金曜 1:13 UTC(10:13 JST)ごろ。
 
 日本の回(2026-11-28〜): 4本に1本ほど、日本が出るお題(何個入る？・重ねてみる・どっちが大きい？)にする(catalog.japan_due)。投稿記録の category が "japan"。
 
