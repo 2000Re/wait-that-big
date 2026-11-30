@@ -535,5 +535,23 @@
     "video_id": "9q48lOzCQc0",
     "privacy": "public",
     "uploaded_at": "2026-11-29T12:24:20+00:00"
+  },
+  {
+    "number": 33,
+    "key": "fit:Mongolia|Belarus",
+    "format": "fit",
+    "countries": [
+      "Mongolia",
+      "Belarus"
+    ],
+    "date": "2026-11-30",
+    "title": "[33] You asked! Can you guess how many Belaruses fit in Mongolia? 🌍",
+    "title_style": "fit_can_you",
+    "ending": "short_tail",
+    "teaser": null,
+    "answer": "About 8 (by area: Mongolia 1.56 million km² ÷ Belarus 208,000 km²).",
+    "video_id": "3R_6r0r0Slg",
+    "privacy": "public",
+    "uploaded_at": "2026-11-30T00:24:30+00:00"
   }
 ]
