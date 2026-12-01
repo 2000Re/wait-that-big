@@ -647,5 +647,20 @@
    "About the same size as Thailand"
   ],
   "image": "img/35-which-country-is-this.jpg"
+ },
+ {
+  "number": 36,
+  "slug": "36-what-if-japan-were-in-south-america",
+  "format": "overlay",
+  "video_id": "WFdVbRqAfUY",
+  "uploaded_at": "2026-12-01T12:15:46+00:00",
+  "question": "What if Japan were in South America?",
+  "choices": [],
+  "answer": null,
+  "result": "Japan would stretch from Brazil to Bolivia.",
+  "details": [
+   "About 2,000 km from end to end"
+  ],
+  "image": "img/36-what-if-japan-were-in-south-america.jpg"
  }
 ]

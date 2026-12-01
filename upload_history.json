@@ -587,5 +587,24 @@
     "video_id": "WqnRRcURSzg",
     "privacy": "public",
     "uploaded_at": "2026-12-01T00:16:09+00:00"
+  },
+  {
+    "number": 36,
+    "key": "overlay:Japan|South America",
+    "format": "overlay",
+    "countries": [
+      "Japan",
+      "Brazil",
+      "Bolivia"
+    ],
+    "date": "2026-12-01",
+    "title": "[36] Put Japan on top of South America. Where does it end? 🌍",
+    "title_style": "overlay_on_top",
+    "ending": "short_tail",
+    "teaser": null,
+    "answer": "It would stretch from Brazil to Bolivia — about 2,000 km.",
+    "video_id": "WFdVbRqAfUY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-01T12:15:46+00:00"
   }
 ]
