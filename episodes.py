@@ -724,7 +724,9 @@ def shape(c, tts, out, rng):
     f_lab = M.font(M.SANS_BOLD, 40)
     fact_txt = (f"About the same size as {K.spoken(twin)}" if twin else f"About {fmt_area(area)}")
     fact_l = M.text_layer([fact_txt], M.font(M.SANS_BOLD, 44), M.GOLD + (255,), shadow=230)
-    area_l = M.text_layer([f"{cs}: {fmt_area(area)}"], M.font(M.SANS, 30), (225, 230, 240, 255), shadow=200)
+    # 比べる国の面積も並べる(どちらの数字か分かるように)
+    area_txt = f"{cs}: {fmt_area(area)}" + (f"   ·   {K.short(twin)}: {fmt_area(geo.area_km2(twin))}" if twin else "")
+    area_l = M.text_layer([area_txt], M.font(M.SANS, 30), (225, 230, 240, 255), shadow=200)
     credit = M.text_layer(credit_lines(M.CREDIT), M.font(M.SANS, 22), (170, 180, 200, 230), shadow=160)
 
     def frame(t):
@@ -767,12 +769,12 @@ def shape(c, tts, out, rng):
     return dict(
         site=dict(question="Which country is this?", choices=choices, answer=correct,
                   result=f"It's {cs}!", details=[f"{cs}: {fmt_area(area)}"] +
-                  ([f"About the same size as {K.spoken(twin)}"] if twin else [])),
+                  ([f"About the same size as {K.spoken(twin)} ({fmt_area(geo.area_km2(twin))})"] if twin else [])),
         title=f"Which country has this shape? 🌍",
         title_vals=dict(continent=K.continent(n), area=fmt_area(area)),
         question="Which country is this?",
-        answer=f"{cs}." + (f" It's about the same size as {K.spoken(twin)} ({fmt_area(area)})." if twin
-                           else f" About {fmt_area(area)}."),
+        answer=f"{cs}." + (f" It's about {fmt_area(area)}, about the same size as {K.spoken(twin)} "
+                           f"({fmt_area(geo.area_km2(twin))})." if twin else f" About {fmt_area(area)}."),
         countries=[n], tags=[cs, "shape quiz", "guess the country"], seconds=end, lines=lines)
 
 
