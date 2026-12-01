@@ -570,5 +570,22 @@
     "video_id": "WG2QrfkTT44",
     "privacy": "public",
     "uploaded_at": "2026-11-30T12:25:14+00:00"
+  },
+  {
+    "number": 35,
+    "key": "shape:Spain",
+    "format": "shape",
+    "countries": [
+      "Spain"
+    ],
+    "date": "2026-12-01",
+    "title": "[35] You asked! This country is 507,000 km². Can you name it? 🌍",
+    "title_style": "shape_area",
+    "ending": "short_tail",
+    "teaser": null,
+    "answer": "Spain. It's about the same size as Thailand (507,000 km²).",
+    "video_id": "WqnRRcURSzg",
+    "privacy": "public",
+    "uploaded_at": "2026-12-01T00:16:09+00:00"
   }
 ]
