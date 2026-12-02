@@ -12,7 +12,7 @@ requests.json(手で書く)の例:
 
 選び方(make_short.py): その回の形式で、まだ出していないお題のうち、リクエストの国をすべて含むものがあれば、
 いちばん得点の高いものを出す(直近に出た国を避ける決まりは、リクエストには使わない)。読み上げの最初に
-「You asked for this one!」、説明の最初に「Requested in the comments」と入れる。
+「A viewer asked for this one!」、説明の最初に「Requested in the comments」と入れる。
 どの形式でも出せない国(国境に争いのある国・地域、遠くに海外領土がある国、小さすぎる国など)は選ばれない。
 scan_requests.py が作る requests_candidates.md に、出せるかどうかが出る。
 """

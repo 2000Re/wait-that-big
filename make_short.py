@@ -211,7 +211,7 @@ def main():
             c = find(args.key)
         elif req and c_req["key"] not in tried:
             c = c_req
-            c["requested"] = True                 # 読み上げに「You asked for this one!」(episodes.vary)
+            c["requested"] = True                 # 読み上げに「A viewer asked for this one!」(episodes.vary)
         else:
             req = None
             c = K.choose(fmt, history + [{"key": k} for k in tried], f"{now.date()}:{number}:{len(tried)}")
@@ -240,8 +240,10 @@ def main():
         raise SystemExit("お題を6回選び直しても動画を作れませんでした")
 
     title, title_style = titles.choose(c["format"], info["title_vals"], history)
-    if req and len(title) + 11 <= 96:            # リクエストの回は題名でも分かるように(コメントすれば出る、と伝える)
-        title = f"You asked! {title}"
+    # リクエストの回は題名でも分かるように(コメントすれば出る、と伝える)。2026-12-03 に「You asked!」から変えた
+    # (リクエストしていない人に「頼んでいない」と言われたため)
+    if req and len(title) + 17 <= 96:
+        title = f"Viewer request: {title}"
     meta = {
         "number": number,
         "key": c["key"],

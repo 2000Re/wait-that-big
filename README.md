@@ -211,7 +211,7 @@ Shorts は最後まで見られると頭からくり返される。くり返し�
    ```
    `id` は重ならない番号。`format` は形式を決めたいときだけ(compare / fit / overlay / space / shape)
 3. **出る**: その回の形式で出せるリクエストがあれば、ふつうの選び方より先に出す(`viewer_requests.py`)。読み上げの最初に
-   「You asked for this one!」、説明の最初に「Requested in the comments」と入る。投稿すると `youtube_upload.py` が
+   「A viewer asked for this one!」、説明の最初に「Requested in the comments」と入る。投稿すると `youtube_upload.py` が
    `done`(回の番号)と `video_id` を書き足す
 
 - 2か国の compare・fit は、ふだんの候補になくても、その2か国で作る(面積の差が5%未満の組み合わせは「何倍」と言えないので出さない。
@@ -316,7 +316,7 @@ stats.md の「視聴者の国」で、アメリカ 52%・インドネシア 14%
 
 日本の回(2026-11-28〜): 4本に1本ほど、日本が出るお題(何個入る？・重ねてみる・どっちが大きい？)にする(catalog.japan_due)。投稿記録の category が "japan"。
 
-差別化(2026-11-29〜): 上の小見出しを「TRUE SIZE · REAL AREA DATA」にした(本当の面積のデータで比べていることを出す)。コメントのリクエストの回は小見出しを「REQUESTED BY VIEWERS」にし、題名の頭に「You asked!」を付ける。
+差別化(2026-11-29〜): 上の小見出しを「TRUE SIZE · REAL AREA DATA」にした(本当の面積のデータで比べていることを出す)。コメントのリクエストの回は小見出しを「REQUESTED BY VIEWERS」にし、題名の頭に「You asked!」を付ける(2026-12-03 に「Viewer request:」、読み上げを「A viewer asked for this one!」に変えた。リクエストしていない人に「頼んでいない」と言われたため)。
 
 面積の注記(2026-11-29〜。episodes.AREA_NOTES): デンマークは本土だけの面積(グリーンランド・フェロー諸島を除く)なので、デンマークが出る回は画面の下と説明欄にそう書く。
 
