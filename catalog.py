@@ -86,7 +86,8 @@ C = {
     "Nepal": ("Nepal", "Nepal", "Nepals"),
     "Belgium": ("Belgium", "Belgium", "Belgiums"),
     # 2026-11-26 に追加(コメントに出た国と、国境の争いがない国。争いのある国・地域や、紛争中の国は入れない)
-    "Belarus": ("Belarus", "Belarus", "Belaruses"),   # 「Belarus inside Mongolia」のリクエスト(#25)のため複数形を入れた
+    "Belarus": ("Belarus", "Belarus", "Belaruses"),
+    "Dominican Rep.": ("Dominican Republic", "the Dominican Republic", "Dominican Republics"),  # 「Russia に何個？」のリクエスト(12/2)   # 「Belarus inside Mongolia」のリクエスト(#25)のため複数形を入れた
     "Latvia": ("Latvia", "Latvia", "Latvias"),
     "Lithuania": ("Lithuania", "Lithuania", "Lithuanias"),
     "Estonia": ("Estonia", "Estonia", "Estonias"),
@@ -195,7 +196,7 @@ def fit_candidates():
             if b == s:
                 continue
             n = geo.area_km2(b) / geo.area_km2(s)
-            if not 3.6 <= n <= 30.4:
+            if not 3.6 <= n <= 30.4 and (b, s) != ("Russia", "Dominican Rep."):
                 continue
             apparent = geo.merc_area(geo.body(b)) / geo.merc_area(geo.body(s))
             surprise = abs(math.log(n / apparent))
