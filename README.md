@@ -61,6 +61,7 @@ YouTube が翻訳を受け付けなかったとき(400・403)は、翻訳なし�
 | `posted_today.py` | 定期実行で、今日もう投稿したかを調べる(1日 `MAX_PER_DAY` 本) |
 | `get_youtube_refresh_token.py` | リフレッシュトークンの取得(ローカルPCで一度だけ) |
 | `data/countries.geojson` | Natural Earth 1:50m の国境(パブリックドメイン)。`tools/prepare_data.py` で作成 |
+| `data/states.geojson` | アメリカの州(47州)の形と陸地の面積。`tools/prepare_states.py` で作成 |
 | `fonts/` | Liberation Sans(SIL OFL) |
 | `branding/` | アイコン・バナー・チャンネルの説明文 |
 
@@ -155,6 +156,8 @@ YouTube のチャンネルは Painted When? と同じ Google アカウント(ブ
 ## 出典
 
 - 地図: [Natural Earth](https://www.naturalearthdata.com/) 1:50m Admin 0 – Countries(パブリックドメイン)
+- アメリカの州の形: Natural Earth 1:50m Admin 1 – States, Provinces と 1:50m Lakes(パブリックドメイン)。湖を切り抜いて使う
+- アメリカの州の面積: [アメリカ国勢調査局 State Area Measurements(2010)](https://www.census.gov/geographies/reference-files/2010/geo/state-area.html) の陸地の面積
 - フォント: Liberation Sans(SIL Open Font License)
 
 ## 毎日の確認(`.github/workflows/daily-check.yml`)
@@ -318,3 +321,21 @@ stats.md の「視聴者の国」で、アメリカ 52%・インドネシア 14%
 面積の注記(2026-11-29〜。episodes.AREA_NOTES): デンマークは本土だけの面積(グリーンランド・フェロー諸島を除く)なので、デンマークが出る回は画面の下と説明欄にそう書く。
 
 宇宙の回(space・space_area)は 2026-11-30 にやめた。CYCLE の space の枠は、いつも「重ねる」(overlay)にする(catalog.next_format)。3日目の再生数が 1,260〜1,564 とどの形式より低く、平均視聴割合も一番低かったため。
+
+## アメリカの州(2026-12-02〜、`data/states.geojson`・`catalog.STATES`)
+
+「Michigans to Afghanistan」のようなリクエストに応えるため、アメリカの州を足した。**ふだんの候補には入れず、
+視聴者のリクエスト(`requests.json`)のときだけ**、比べっこ・何個入る？で出す(州と国、州と州)。
+
+- 形: Natural Earth の州の形は五大湖の上まで含むので、Natural Earth の湖を切り抜く。地図の下地には州の境を描かず、
+  お題に出る州だけ色を付けて重ねる(`media.base_map`)
+- 面積: 国勢調査局の**陸地の面積**(水面を含めない)。ミシガン州は水面を含めると 250,487 km²、陸地は 146,435 km² で大きく違う。
+  画面の下と説明欄に「Michigan = land area only (U.S. Census Bureau), not counting lakes or coastal waters」と出す(`episodes.AREA_NOTES`)
+- 入れない州: 湖を切り抜いた形の面積が陸地の面積と5%より大きくずれる州(ルイジアナ +6.7%・マサチューセッツ +5.1%。海の入り江が形に入る)、
+  同じ名前の国があるジョージア。ワシントン D.C. は州ではない
+- コメントの「Michigans」のような複数形も拾う(`viewer_requests.aliases`)
+- 作り直すとき: `python tools/prepare_states.py <admin_1 の geojson> <lakes の geojson> <国勢調査局のページを保存した HTML>`
+
+同じ日に、アフガニスタンを扱う国に足した。パキスタンとの国境線(デュランド線)をアフガニスタン側が認めていないが、
+国の範囲そのものの争いではないので、比べっこ・何個入る？・重ねるには出す。国境線を主役に見せる形当てには出さない(`SHAPE_EXCLUDE`)。
+

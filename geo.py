@@ -16,6 +16,10 @@ DATA = Path(__file__).resolve().parent / "data" / "countries.geojson"
 GEOD = Geod(ellps="WGS84")
 FEATS = json.loads(DATA.read_text())["features"]
 NAMES = {f["properties"]["NAME"] for f in FEATS}
+# アメリカの州(2026-12-02〜、tools/prepare_states.py)。地図の下地には描かず、お題に出るときだけ使う。
+# 面積は国勢調査局の陸地の面積(LAND_KM2)を使う(Natural Earth の形は湖を切り抜いてあるが、細かい水面は残る)
+STATE_FEATS = json.loads((DATA.parent / "states.geojson").read_text())["features"]
+STATE_NAMES = {f["properties"]["NAME"] for f in STATE_FEATS}
 MAIN_BODY_GAP_KM = 500    # 本体の島からこれ以内の島を、同じ「本体」とみなす(遠くの海外領土を除くため)
 
 
@@ -47,7 +51,14 @@ def feature(name):
     for f in FEATS:
         if f["properties"]["NAME"] == name:
             return f
+    for f in STATE_FEATS:
+        if f["properties"]["NAME"] == name:
+            return f
     raise KeyError(name)
+
+
+def is_state(name):
+    return name in STATE_NAMES and name not in NAMES
 
 
 def ring_area_km2(ring):
@@ -86,7 +97,9 @@ def body(name):
 
 @lru_cache(maxsize=None)
 def area_km2(name):
-    """国全体の面積(km²)。"""
+    """国全体の面積(km²)。州は国勢調査局の陸地の面積。"""
+    if is_state(name):
+        return float(feature(name)["properties"]["LAND_KM2"])
     return sum(ring_area_km2(r) for r in rings(feature(name)["geometry"]))
 
 
@@ -97,7 +110,7 @@ def body_area_km2(name):
 
 def body_share(name):
     """国全体の面積のうち、本体が占める割合。1に近いほど「その形=その国」と言ってよい。"""
-    return body_area_km2(name) / area_km2(name)
+    return body_area_km2(name) / sum(ring_area_km2(r) for r in rings(feature(name)["geometry"]))
 
 
 @lru_cache(maxsize=None)

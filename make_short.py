@@ -167,6 +167,10 @@ def find(key):
     for c in K.CANDIDATES[fmt]():
         if c["key"] == key:
             return c
+    names = key.split(":", 1)[1].split("|")
+    for c in R.candidates(fmt, names):              # リクエストのときだけ作る組み合わせ(州など)
+        if c["key"] == key:
+            return c
     raise SystemExit(f"お題が見つかりません: {key}")
 
 

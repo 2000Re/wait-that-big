@@ -75,6 +75,9 @@ def vary(c, key, **kw):
 # 面積の数え方の注記(2026-11-29〜)。デンマークの面積は本土だけ(グリーンランド・フェロー諸島を除く。
 # Natural Earth でも別の地域)。「グリーンランドもデンマークの一部だから間違い」というコメントがあったので、明記する
 AREA_NOTES = {"Denmark": "Denmark = mainland Denmark only (not counting Greenland or the Faroe Islands)"}
+# アメリカの州は陸地の面積(湖や海の水面を含めない)。ミシガン州などは水面を含めると面積が大きく変わる
+AREA_NOTES.update({n: f"{n} = land area only (U.S. Census Bureau), not counting lakes or coastal waters"
+                   for n in K.STATES})
 NOTE = ""            # 今の回の注記(make_short.py が入れる)。画面の下の出典の行の上に出す
 NOTE_SHIFT = 28
 
@@ -269,7 +272,7 @@ def fit_choices(n, rng):
 
 def fit(c, tts, out, rng):
     big, small = c["big"], c["small"]
-    sb, ss, plural = K.short(big), K.short(small), K.C[small][2]
+    sb, ss, plural = K.short(big), K.short(small), K.info(small)[2]
     vb = K.spoken(big)
     area_b, area_s = geo.area_km2(big), geo.area_km2(small)
     n = round(area_b / area_s)

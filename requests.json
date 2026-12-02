@@ -158,5 +158,15 @@
     "note": "11/30 の #33 と 12/2 のコメント(Dominican Republics inside Russia: 何個入る？ 約350個)",
     "added": "2026-12-02",
     "priority": true
+  },
+  {
+    "id": 15,
+    "countries": [
+      "Afghanistan",
+      "Michigan"
+    ],
+    "format": "fit",
+    "note": "12/2 のコメント(Michigans to Afghanistan: 何個入る？ 陸地の面積で約4個)",
+    "added": "2026-12-02"
   }
 ]

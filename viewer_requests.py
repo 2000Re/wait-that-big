@@ -41,8 +41,10 @@ def aliases():
     out = {}
     for n in geo.NAMES:
         out[n.lower()] = n
-    for n, (short, spoken, _plural) in K.C.items():
-        for s in (n, short, spoken, spoken.replace("the ", "")):
+    for n, (short, spoken, plural) in {**K.STATES, **K.C}.items():
+        for s in (n, short, spoken, spoken.replace("the ", ""), plural):      # 「Michigans to Afghanistan」の複数形も
+            if not s:
+                continue
             out[s.lower()] = n
     out.update(EXTRA)
     return out
@@ -91,7 +93,7 @@ def candidates(fmt, names, used=()):
         if fmt == "compare" and r >= 1.05:      # ほぼ同じ大きさでも「約1.1倍」と言える
             # 小さい方(a)を大きい方(b)の上へ動かす(episodes.compare は b の方が大きい前提)
             out = [dict(format="compare", key=f"compare:{small}|{big}", a=small, b=big, score=0)]
-        elif fmt == "fit" and round(r) >= 2 and K.C[small][2] and geo.compact_share(small) >= 0.9:
+        elif fmt == "fit" and round(r) >= 2 and K.info(small)[2] and geo.compact_share(small) >= 0.9:
             out = [dict(format="fit", key=f"fit:{big}|{small}", big=big, small=small, score=0)]
         out = [c for c in out if c["key"] not in used]
     return sorted(out, key=lambda c: -c["score"])
