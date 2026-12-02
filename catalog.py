@@ -86,7 +86,8 @@ C = {
     "Nepal": ("Nepal", "Nepal", "Nepals"),
     "Belgium": ("Belgium", "Belgium", "Belgiums"),
     # 2026-11-26 に追加(コメントに出た国と、国境の争いがない国。争いのある国・地域や、紛争中の国は入れない)
-    "Belarus": ("Belarus", "Belarus", "Belaruses"),   # 「Belarus inside Mongolia」のリクエスト(#25)のため複数形を入れた
+    "Belarus": ("Belarus", "Belarus", "Belaruses"),
+    "Dominican Rep.": ("Dominican Republic", "the Dominican Republic", "Dominican Republics"),  # 「Russia に何個？」のリクエスト(12/2)   # 「Belarus inside Mongolia」のリクエスト(#25)のため複数形を入れた
     "Latvia": ("Latvia", "Latvia", "Latvias"),
     "Lithuania": ("Lithuania", "Lithuania", "Lithuanias"),
     "Estonia": ("Estonia", "Estonia", "Estonias"),
@@ -183,6 +184,10 @@ def compare_candidates():
     return out
 
 
+# 3.6〜30個の範囲の外でも出す組み合わせ(視聴者のリクエスト)。数が多いと並べるのに時間がかかるので、ここに書いたものだけ
+FIT_BIG = {("Russia", "Dominican Rep.")}   # 約350個(12/2 のリクエスト)
+
+
 def fit_candidates():
     """(B 大きい国, S 小さい国, 得点)。B はまとまった形(いちばん大きな島が本体の大部分)。"""
     out = []
@@ -195,7 +200,7 @@ def fit_candidates():
             if b == s:
                 continue
             n = geo.area_km2(b) / geo.area_km2(s)
-            if not 3.6 <= n <= 30.4:
+            if not 3.6 <= n <= 30.4 and (b, s) not in FIT_BIG:
                 continue
             apparent = geo.merc_area(geo.body(b)) / geo.merc_area(geo.body(s))
             surprise = abs(math.log(n / apparent))

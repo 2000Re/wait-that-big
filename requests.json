@@ -145,5 +145,16 @@
     "added": "2026-11-30",
     "done": 35,
     "video_id": "WqnRRcURSzg"
+  },
+  {
+    "id": 14,
+    "countries": [
+      "Russia",
+      "Dominican Republic"
+    ],
+    "format": "fit",
+    "note": "11/30 の #33 と 12/2 のコメント(Dominican Republics inside Russia: 何個入る？ 約350個)",
+    "added": "2026-12-02",
+    "priority": true
   }
 ]
