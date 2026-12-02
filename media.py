@@ -140,6 +140,11 @@ def base_map(view, colors=None, hide=(), equator=False):
             mid = sum(lo for lo, _ in r) / len(r)
             shift = round((lon_c - mid) / 360) * 360
             d.polygon([view.xy(lo + shift, la) for lo, la in r], fill=col + (255,), outline=(20, 28, 44, 255))
+    # アメリカの州は下地に描かない。色を付けるときだけ、国の上に重ねて描く
+    for name, col in colors.items():
+        if geo.is_state(name):
+            for ring in geo.rings(geo.feature(name)["geometry"]):
+                d.polygon([view.xy(lo, la) for lo, la in geo.unwrap(ring)], fill=col + (255,), outline=(20, 28, 44, 255))
     sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     ImageDraw.Draw(sh).rectangle([0, 0, W, SHADE_TOP], fill=(8, 12, 24, 235))
     img.alpha_composite(sh)

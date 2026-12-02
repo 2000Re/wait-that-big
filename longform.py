@@ -251,7 +251,7 @@ def round_compare(c, no, total, tts):
 
 def round_fit(c, no, total, tts, rng):
     big, small = c["big"], c["small"]
-    sb, ss, plural, vb = K.short(big), K.short(small), K.C[small][2], K.spoken(big)
+    sb, ss, plural, vb = K.short(big), K.short(small), K.info(small)[2], K.spoken(big)
     area_b, area_s = geo.area_km2(big), geo.area_km2(small)
     n = round(area_b / area_s)
     choices, correct = E.fit_choices(n, rng)

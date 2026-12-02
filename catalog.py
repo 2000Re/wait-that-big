@@ -87,7 +87,10 @@ C = {
     "Belgium": ("Belgium", "Belgium", "Belgiums"),
     # 2026-11-26 に追加(コメントに出た国と、国境の争いがない国。争いのある国・地域や、紛争中の国は入れない)
     "Belarus": ("Belarus", "Belarus", "Belaruses"),
-    "Dominican Rep.": ("Dominican Republic", "the Dominican Republic", "Dominican Republics"),  # 「Russia に何個？」のリクエスト(12/2)   # 「Belarus inside Mongolia」のリクエスト(#25)のため複数形を入れた
+    "Dominican Rep.": ("Dominican Republic", "the Dominican Republic", "Dominican Republics"),  # 「Russia に何個？」のリクエスト(12/2)
+    # パキスタンとの国境線(デュランド線)をアフガニスタン側が認めていないが、国の範囲そのものの争いではない。
+    # 国境線を主役に見せる形当て(SHAPE_EXCLUDE)には出さない(2026-12-02)
+    "Afghanistan": ("Afghanistan", "Afghanistan", "Afghanistans"),   # 「Belarus inside Mongolia」のリクエスト(#25)のため複数形を入れた
     "Latvia": ("Latvia", "Latvia", "Latvias"),
     "Lithuania": ("Lithuania", "Lithuania", "Lithuanias"),
     "Estonia": ("Estonia", "Estonia", "Estonias"),
@@ -143,12 +146,22 @@ REGIONS = [
 ]
 
 
+# アメリカの州(2026-12-02〜)。ふだんの候補(*_candidates)には入れず、視聴者のリクエストのときだけ出す
+# (viewer_requests.candidates の「2か国で作る」道)。面積は国勢調査局の陸地の面積(geo.area_km2)
+STATES = {n: (n, n, n + "s") for n in sorted(geo.STATE_NAMES - set(geo.NAMES))}
+
+
+def info(n):
+    """(画面の短い名前, 読み上げの名前, 複数形)。国(C)か州(STATES)。"""
+    return C.get(n) or STATES[n]
+
+
 def short(n):
-    return C[n][0]
+    return info(n)[0]
 
 
 def spoken(n):
-    return C[n][1]
+    return info(n)[1]
 
 
 def cap(s):
@@ -156,7 +169,7 @@ def cap(s):
 
 
 def _ok_size(n):
-    return n in C and geo.body_share(n) >= BODY_SHARE_MIN
+    return (n in C or n in STATES) and geo.body_share(n) >= BODY_SHARE_MIN
 
 
 def lat_of(n):
@@ -319,7 +332,7 @@ def continent(n):
 
 
 # 形当ては国境線そのものを主役に見せるので、国境に争いのある地域を含む国は出さない(カシミール、クリミアなど)
-SHAPE_EXCLUDE = {"India", "China", "Pakistan", "Russia", "Ukraine"}
+SHAPE_EXCLUDE = {"India", "China", "Pakistan", "Russia", "Ukraine", "Afghanistan"}
 
 
 def shape_candidates():
