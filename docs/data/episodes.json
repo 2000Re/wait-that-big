@@ -662,5 +662,26 @@
    "About 2,000 km from end to end"
   ],
   "image": "img/36-what-if-japan-were-in-south-america.jpg"
+ },
+ {
+  "number": 37,
+  "slug": "37-how-many-latvias-fit-inside-cameroon",
+  "format": "fit",
+  "video_id": "mvh5JiH278A",
+  "uploaded_at": "2026-12-02T00:16:39+00:00",
+  "question": "How many Latvias fit inside Cameroon?",
+  "choices": [
+   "4",
+   "7",
+   "11"
+  ],
+  "answer": 1,
+  "result": "About 7 Latvias!",
+  "details": [
+   "Cameroon: 464,000 km²",
+   "Latvia: 65,000 km²",
+   "464,000 km² ÷ 65,000 km² ≈ 7"
+  ],
+  "image": "img/37-how-many-latvias-fit-inside-cameroon.jpg"
  }
 ]

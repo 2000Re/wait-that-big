@@ -606,5 +606,23 @@
     "video_id": "WFdVbRqAfUY",
     "privacy": "public",
     "uploaded_at": "2026-12-01T12:15:46+00:00"
+  },
+  {
+    "number": 37,
+    "key": "fit:Cameroon|Latvia",
+    "format": "fit",
+    "countries": [
+      "Cameroon",
+      "Latvia"
+    ],
+    "date": "2026-12-02",
+    "title": "[37] You asked! Fill Cameroon with Latvias: how many does it take? 🌍",
+    "title_style": "fit_fill",
+    "ending": "short_tail",
+    "teaser": null,
+    "answer": "About 7 (by area: Cameroon 464,000 km² ÷ Latvia 65,000 km²).",
+    "video_id": "mvh5JiH278A",
+    "privacy": "public",
+    "uploaded_at": "2026-12-02T00:16:39+00:00"
   }
 ]
