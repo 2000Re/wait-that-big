@@ -7,6 +7,7 @@ requests.json(手で書く)の例:
   ]
   - countries: 国の名前(英語)。"UK"・"Britain"・"Holland" などの言い方でもよい(ALIASES)
   - format: 形式を指定するとき(compare / fit / overlay / space / shape)。null なら、その回の形式で出せれば出す
+  - priority: true にすると、古いリクエストより先に出す(ユーザーが優先したいと言ったもの)
   - 投稿すると youtube_upload.py が "done"(回の番号)と "video_id" を書き足す。done のあるものは選ばない
 
 選び方(make_short.py): その回の形式で、まだ出していないお題のうち、リクエストの国をすべて含むものがあれば、
@@ -102,9 +103,9 @@ def formats_for(names, used=()):
 
 
 def pick(fmt, history):
-    """(お題, リクエスト) か (None, None)。古いリクエストから順に見る。"""
+    """(お題, リクエスト) か (None, None)。"priority": true のものを先に、あとは古いリクエストから順に見る。"""
     used = {h["key"] for h in history}
-    for req in sorted(load(), key=lambda r: r.get("id", 0)):
+    for req in sorted(load(), key=lambda r: (not r.get("priority"), r.get("id", 0))):
         if req.get("done") or (req.get("format") and req["format"] != fmt):
             continue
         names = [resolve(n) for n in req.get("countries", [])]
