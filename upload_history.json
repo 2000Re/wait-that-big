@@ -624,5 +624,23 @@
     "video_id": "mvh5JiH278A",
     "privacy": "public",
     "uploaded_at": "2026-12-02T00:16:39+00:00"
+  },
+  {
+    "number": 38,
+    "key": "compare:Vietnam|Japan",
+    "format": "compare",
+    "countries": [
+      "Vietnam",
+      "Japan"
+    ],
+    "date": "2026-12-02",
+    "title": "[38] You asked! Vietnam or Japan: which is bigger? 🌍",
+    "title_style": "compare_classic",
+    "ending": "short_tail",
+    "teaser": null,
+    "answer": "Japan is about 1.1× bigger (370,000 km² vs 328,000 km²).",
+    "video_id": "_1KIwVJBczo",
+    "privacy": "public",
+    "uploaded_at": "2026-12-02T12:16:08+00:00"
   }
 ]
