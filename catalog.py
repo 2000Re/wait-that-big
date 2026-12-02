@@ -184,6 +184,10 @@ def compare_candidates():
     return out
 
 
+# 3.6〜30個の範囲の外でも出す組み合わせ(視聴者のリクエスト)。数が多いと並べるのに時間がかかるので、ここに書いたものだけ
+FIT_BIG = {("Russia", "Dominican Rep.")}   # 約350個(12/2 のリクエスト)
+
+
 def fit_candidates():
     """(B 大きい国, S 小さい国, 得点)。B はまとまった形(いちばん大きな島が本体の大部分)。"""
     out = []
@@ -196,7 +200,7 @@ def fit_candidates():
             if b == s:
                 continue
             n = geo.area_km2(b) / geo.area_km2(s)
-            if not 3.6 <= n <= 30.4 and (b, s) != ("Russia", "Dominican Rep."):
+            if not 3.6 <= n <= 30.4 and (b, s) not in FIT_BIG:
                 continue
             apparent = geo.merc_area(geo.body(b)) / geo.merc_area(geo.body(s))
             surprise = abs(math.log(n / apparent))

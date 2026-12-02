@@ -10,6 +10,7 @@ from pyproj import Proj
 from shapely.affinity import rotate
 from shapely.geometry import MultiPolygon, Polygon
 from shapely.ops import unary_union
+from shapely.strtree import STRtree
 
 import catalog as K
 import geo
@@ -222,6 +223,8 @@ def _pack(view, inside, small, n):
     rings = geo.compact_body(small)          # 何個入るかは面積(本体全体)で数え、並べる形は本島のまとまりだけ
     cache = {}
     placed, union = [], None
+    many = n > 40                            # 数が多いときは、重なりを近くの形とだけ比べて速くする
+    shapes, angles = [], (range(0, 180, 30) if not many else (0, 60, 120))
     for _ in range(n):
         best = None
         for (x, y) in cands:
@@ -232,16 +235,25 @@ def _pack(view, inside, small, n):
                 full = MultiPolygon(ps)
                 cache[(x, y)] = (full, full.simplify(3))
             full, simp = cache[(x, y)]
-            for ang in range(0, 180, 30):
+            for ang in angles:
                 g = rotate(simp, ang, origin=(x, y))
-                cost = g.difference(inside).area + (1.5 * g.intersection(union).area if union is not None else 0.0)
+                if many:
+                    near = [q for q in tree.query(g)] if shapes else []
+                    over = sum(g.intersection(shapes[i]).area for i in near)
+                else:
+                    over = g.intersection(union).area if union is not None else 0.0
+                cost = g.difference(inside).area + 1.5 * over
                 if best is None or cost < best[0]:
                     best = (cost, (x, y), ang)
         _, xy, ang = best
         g = rotate(cache[xy][0], ang, origin=xy)
         placed.append([list(p.exterior.coords) for p in g.geoms])
         sg = rotate(cache[xy][1], ang, origin=xy)
-        union = sg if union is None else unary_union([union, sg])
+        if many:
+            shapes.append(sg)
+            tree = STRtree(shapes)
+        else:
+            union = sg if union is None else unary_union([union, sg])
     return placed
 
 
@@ -288,7 +300,8 @@ def fit(c, tts, out, rng):
     at["outro"] = at["ans"] + dur["ans"] + 0.6
     end = at["outro"] + dur["outro"] + TAIL
     effects = [(M.sfx_whoosh(), 0.0), *M.countdown_ticks(reveal), (M.sfx_ding(), at["ans"])]
-    effects += [(M.sfx_pop(), t_fill0 + k * step) for k in range(len(copies))]
+    every = max(1, math.ceil(len(copies) / 40))     # 数が多いときは、ポンの音を40回くらいまでに間引く
+    effects += [(M.sfx_pop(), t_fill0 + k * step) for k in range(0, len(copies), every)]
     wav = out / "audio.wav"
     M.write_audio(wav, end, clips, at, effects)
 
@@ -296,7 +309,10 @@ def fit(c, tts, out, rng):
     pills = [M.pill(ch, (200, 200, 210), w=220) for ch in choices]
     right = M.pill(choices[correct], (200, 200, 210), w=220, glow=True)
     f_count = M.font(M.SANS_BOLD, 120)
-    big_txt = M.text_layer([f"About {n} {plural}!"], M.font(M.SANS_BOLD, 70), M.GOLD + (255,), shadow=230)
+    ans_txt, ans_size = f"About {n} {plural}!", 70
+    while ans_size > 44 and M.font(M.SANS_BOLD, ans_size).getlength(ans_txt) > W - 180:   # 長い国名でも画面に収める
+        ans_size -= 2
+    big_txt = M.text_layer([ans_txt], M.font(M.SANS_BOLD, ans_size), M.GOLD + (255,), shadow=230)
     note = M.text_layer([f"by area: {sb} {fmt_area(area_b)} ÷ {ss} {fmt_area(area_s)}"], M.font(M.SANS, 28),
                         (220, 225, 235, 255), shadow=200)
     credit = M.text_layer(credit_lines(M.CREDIT), M.font(M.SANS, 22), (170, 180, 200, 230), shadow=160)
