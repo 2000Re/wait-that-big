@@ -702,5 +702,20 @@
    "Vietnam: 328,000 km²"
   ],
   "image": "img/38-vietnam-or-japan-which-is-bigger.jpg"
+ },
+ {
+  "number": 39,
+  "slug": "39-what-if-india-were-in-africa",
+  "format": "overlay",
+  "video_id": "YbTNnlHFgPI",
+  "uploaded_at": "2026-12-03T00:21:48+00:00",
+  "question": "What if India were in Africa?",
+  "choices": [],
+  "answer": null,
+  "result": "India would stretch from Ethiopia to Angola.",
+  "details": [
+   "About 3,100 km from end to end"
+  ],
+  "image": "img/39-what-if-india-were-in-africa.jpg"
  }
 ]

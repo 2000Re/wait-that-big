@@ -642,5 +642,24 @@
     "video_id": "_1KIwVJBczo",
     "privacy": "public",
     "uploaded_at": "2026-12-02T12:16:08+00:00"
+  },
+  {
+    "number": 39,
+    "key": "overlay:India|Africa",
+    "format": "overlay",
+    "countries": [
+      "India",
+      "Ethiopia",
+      "Angola"
+    ],
+    "date": "2026-12-03",
+    "title": "[39] India over Africa: the true size will surprise you 🌍",
+    "title_style": "overlay_surprise",
+    "ending": "short_tail",
+    "teaser": null,
+    "answer": "It would stretch from Ethiopia to Angola — about 3,100 km.",
+    "video_id": "YbTNnlHFgPI",
+    "privacy": "public",
+    "uploaded_at": "2026-12-03T00:21:48+00:00"
   }
 ]
