@@ -220,7 +220,7 @@ def main():
         print("お題:", c["key"])
         c["number"] = number                      # 言い回しを番号で回す(episodes.vary)
         E.CURRENT = c
-        E.NOTE = " · ".join(E.AREA_NOTES[n] for n in sorted(K.countries_of(c)) if n in E.AREA_NOTES)
+        E.NOTE = " · ".join(dict.fromkeys(E.AREA_NOTES[n] for n in sorted(K.countries_of(c)) if n in E.AREA_NOTES))   # 同じ注記は1回だけ
         if teaser:
             c["teaser"] = {"outro": f"That was round {teaser[3]}. Want {rest} more? Tap the link to play the full "
                                     "challenge!"}
