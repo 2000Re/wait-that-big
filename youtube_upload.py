@@ -172,6 +172,7 @@ def main():
         "number": meta["number"],
         "key": meta["key"],
         "format": meta["format"],
+        "category": meta.get("category"),   # japan(日本の回)か None(2026-12-03〜。それまで記録に入っていなかった)
         "countries": meta["countries"],
         "date": meta["date"],
         "title": meta["title"],
