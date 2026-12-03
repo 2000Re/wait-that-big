@@ -169,5 +169,15 @@
     "note": "12/2 のコメント(Michigans to Afghanistan: 何個入る？ 陸地の面積で約4個)",
     "added": "2026-12-02",
     "priority": true
+  },
+  {
+    "id": 16,
+    "countries": [
+      "Kazakhstan",
+      "India"
+    ],
+    "format": "compare",
+    "note": "12/3 のコメント(ロシア語で「Казакстан Индия」。インドはカザフスタンの約1.2倍)",
+    "added": "2026-12-03"
   }
 ]
