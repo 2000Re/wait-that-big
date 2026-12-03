@@ -717,5 +717,26 @@
    "About 3,100 km from end to end"
   ],
   "image": "img/39-what-if-india-were-in-africa.jpg"
+ },
+ {
+  "number": 40,
+  "slug": "40-how-many-dominican-republics-fit-inside-russia",
+  "format": "fit",
+  "video_id": "pPX1VQL2J7A",
+  "uploaded_at": "2026-12-03T12:19:46+00:00",
+  "question": "How many Dominican Republics fit inside Russia?",
+  "choices": [
+   "193",
+   "350",
+   "560"
+  ],
+  "answer": 1,
+  "result": "About 350 Dominican Republics!",
+  "details": [
+   "Russia: 16.97 million km²",
+   "Dominican Republic: 48,000 km²",
+   "16.97 million km² ÷ 48,000 km² ≈ 350"
+  ],
+  "image": "img/40-how-many-dominican-republics-fit-inside-russia.jpg"
  }
 ]

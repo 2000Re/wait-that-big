@@ -661,5 +661,23 @@
     "video_id": "YbTNnlHFgPI",
     "privacy": "public",
     "uploaded_at": "2026-12-03T00:21:48+00:00"
+  },
+  {
+    "number": 40,
+    "key": "fit:Russia|Dominican Rep.",
+    "format": "fit",
+    "countries": [
+      "Russia",
+      "Dominican Rep."
+    ],
+    "date": "2026-12-03",
+    "title": "[40] Viewer request: True size: how many Dominican Republics are in Russia? 🌍",
+    "title_style": "fit_true_size",
+    "ending": "short_tail",
+    "teaser": null,
+    "answer": "About 350 (by area: Russia 16.97 million km² ÷ Dominican Republic 48,000 km²).",
+    "video_id": "pPX1VQL2J7A",
+    "privacy": "public",
+    "uploaded_at": "2026-12-03T12:19:46+00:00"
   }
 ]
