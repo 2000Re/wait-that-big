@@ -76,14 +76,24 @@ def vary(c, key, **kw):
 # Natural Earth でも別の地域)。「グリーンランドもデンマークの一部だから間違い」というコメントがあったので、明記する
 AREA_NOTES = {"Denmark": "Denmark = mainland Denmark only (not counting Greenland or the Faroe Islands)"}
 # アメリカの州は陸地の面積(湖や海の水面を含めない)。ミシガン州などは水面を含めると面積が大きく変わる
+# カシミールの国境(2026-12-03〜)。地図(Natural Earth)は実際に治めている範囲で引いてあり、インドの公式の地図
+# (パキスタン・中国が治める地域もインドに含む)と違う。「Indian map is wrong」というコメントが来たので、
+# インド・パキスタン・中国が出る回に注記を出す(どちらが正しいとは言わない)
+KASHMIR_NOTE = "Borders shown as currently administered (Natural Earth); parts of Kashmir are disputed"
+AREA_NOTES.update({n: KASHMIR_NOTE for n in ("India", "Pakistan", "China")})
 AREA_NOTES.update({n: f"{n} = land area only (U.S. Census Bureau), not counting lakes or coastal waters"
                    for n in K.STATES})
 NOTE = ""            # 今の回の注記(make_short.py が入れる)。画面の下の出典の行の上に出す
 NOTE_SHIFT = 28
 
 
+def note_lines():
+    """注記を1つずつ別の行に(2つ重なると1行に収まらないため)。"""
+    return NOTE.split(" · ") if NOTE else []
+
+
 def credit_lines(text):
-    return [NOTE, text] if NOTE else [text]
+    return note_lines() + [text]
 
 
 def place_name(ne_name):
@@ -186,7 +196,7 @@ def compare(c, tts, out, rng):
             img.alpha_composite(M.with_alpha(big, rr), (0, 1430))
             if t >= at["why"]:
                 img.alpha_composite(M.with_alpha(stats, M.ease((t - at["why"]) / 0.4)), (0, 1430 + 70 * len(big_lines) + 30))
-        img.alpha_composite(credit, (0, 1850 - NOTE_SHIFT * bool(NOTE)))
+        img.alpha_composite(credit, (0, 1850 - NOTE_SHIFT * len(note_lines())))
         return img
 
     M.render(out / "video.mp4", wav, end, frame)
@@ -357,7 +367,7 @@ def fit(c, tts, out, rng):
             M.band(img, 1430, 1610, rr)
             img.alpha_composite(M.with_alpha(big_txt, rr), (0, 1440))
             img.alpha_composite(M.with_alpha(note, rr), (0, 1545))
-        img.alpha_composite(credit, (0, 1850 - NOTE_SHIFT * bool(NOTE)))
+        img.alpha_composite(credit, (0, 1850 - NOTE_SHIFT * len(note_lines())))
         return img
 
     M.render(out / "video.mp4", wav, end, frame)
@@ -481,7 +491,7 @@ def overlay(c, tts, out, rng):
         if rk > 0:
             M.band(img, 1725, 1835, rk, x0=170, x1=W - 170)
             ImageDraw.Draw(img).text((W / 2, 1780), f"≈ {km:,} km", font=f_km, fill=M.GOLD + (int(255 * rk),), anchor="mm")
-        img.alpha_composite(credit, (0, 1862 - NOTE_SHIFT * bool(NOTE)))
+        img.alpha_composite(credit, (0, 1862 - NOTE_SHIFT * len(note_lines())))
         return img
 
     M.render(out / "video.mp4", wav, end, frame)
@@ -661,7 +671,7 @@ def space(c, tts, out, rng):
             else:
                 img.alpha_composite(M.with_alpha(pl, 1 - 0.6 * rr), (px, pill_y))
         M.timer_bar(img, t, 0.0, reveal, y=timer_y)
-        img.alpha_composite(credit, (0, 1860 - NOTE_SHIFT * bool(NOTE)))
+        img.alpha_composite(credit, (0, 1860 - NOTE_SHIFT * len(note_lines())))
         return img
 
     M.render(out / "video.mp4", wav, end, frame)
@@ -780,7 +790,7 @@ def shape(c, tts, out, rng):
             M.band(img, 1450, 1610, rf)
             img.alpha_composite(M.with_alpha(fact_l, rf), (0, 1462))
             img.alpha_composite(M.with_alpha(area_l, rf), (0, 1540))
-        img.alpha_composite(credit, (0, 1850 - NOTE_SHIFT * bool(NOTE)))
+        img.alpha_composite(credit, (0, 1850 - NOTE_SHIFT * len(note_lines())))
         return img
 
     M.render(out / "video.mp4", wav, end, frame)
@@ -972,7 +982,7 @@ def space_area(c, tts, out, rng):
             else:
                 img.alpha_composite(M.with_alpha(pl, 1 - 0.6 * rr), (px, pill_y))
         M.timer_bar(img, t, 0.0, reveal, y=timer_y)
-        img.alpha_composite(credit, (0, 1860 - NOTE_SHIFT * bool(NOTE)))
+        img.alpha_composite(credit, (0, 1860 - NOTE_SHIFT * len(note_lines())))
         return img
 
     M.render(out / "video.mp4", wav, end, frame)
