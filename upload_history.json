@@ -719,5 +719,25 @@
     "privacy": "public",
     "uploaded_at": "2026-12-03T12:19:46+00:00",
     "category": null
+  },
+  {
+    "number": 41,
+    "key": "overlay:Japan|the Middle East",
+    "format": "overlay",
+    "category": "japan",
+    "countries": [
+      "Japan",
+      "Iran",
+      "Saudi Arabia"
+    ],
+    "date": "2026-12-04",
+    "title": "[41] What if Japan were in the Middle East? 🌍",
+    "title_style": "overlay_classic",
+    "ending": "short_tail",
+    "teaser": null,
+    "answer": "It would stretch from Iran to Saudi Arabia — about 2,000 km.",
+    "video_id": "6cpJKTFDwG0",
+    "privacy": "public",
+    "uploaded_at": "2026-12-04T00:40:38+00:00"
   }
 ]
