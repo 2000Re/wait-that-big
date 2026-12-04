@@ -18,6 +18,7 @@ scan_requests.py が作る requests_candidates.md に、出せるかどうかが
 """
 import json
 import re
+import unicodedata
 from pathlib import Path
 
 import catalog as K
@@ -60,6 +61,8 @@ def resolve(name):
 def find_in_text(text):
     """文の中に出てくる国(Natural Earth の名前)を、出てきた順に。"""
     found = []
+    # 飾り文字(𝕔𝕙𝕒𝕕 などの数学用の文字)や全角文字を、ふつうの文字に直してから読む(2026-12-04〜)
+    text = unicodedata.normalize("NFKC", text)
     low = " " + re.sub(r"[^\w' .-]", " ", text.lower()) + " "
     for alias in sorted(ALIASES, key=len, reverse=True):
         if len(alias) < 3 and alias not in ("uk", "us"):
