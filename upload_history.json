@@ -739,5 +739,23 @@
     "video_id": "6cpJKTFDwG0",
     "privacy": "public",
     "uploaded_at": "2026-12-04T00:40:38+00:00"
+  },
+  {
+    "number": 42,
+    "key": "shape:Norway",
+    "format": "shape",
+    "category": null,
+    "countries": [
+      "Norway"
+    ],
+    "date": "2026-12-04",
+    "title": "[42] Only the shape: which country is it? 🌍",
+    "title_style": "shape_shape_only",
+    "ending": "short_tail",
+    "teaser": null,
+    "answer": "Norway. It's about 387,000 km², about the same size as Zimbabwe (389,000 km²).",
+    "video_id": "dCvjYjK1tf8",
+    "privacy": "public",
+    "uploaded_at": "2026-12-04T12:15:39+00:00"
   }
 ]

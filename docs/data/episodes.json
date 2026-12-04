@@ -753,5 +753,25 @@
    "About 2,000 km from end to end"
   ],
   "image": "img/41-what-if-japan-were-in-the-middle-east.jpg"
+ },
+ {
+  "number": 42,
+  "slug": "42-which-country-is-this",
+  "format": "shape",
+  "video_id": "dCvjYjK1tf8",
+  "uploaded_at": "2026-12-04T12:15:39+00:00",
+  "question": "Which country is this?",
+  "choices": [
+   "Finland",
+   "Spain",
+   "Norway"
+  ],
+  "answer": 2,
+  "result": "It's Norway!",
+  "details": [
+   "Norway: 387,000 km²",
+   "About the same size as Zimbabwe (389,000 km²)"
+  ],
+  "image": "img/42-which-country-is-this.jpg"
  }
 ]
