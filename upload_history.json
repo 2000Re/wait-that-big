@@ -777,5 +777,24 @@
     "video_id": "Z4krj1r0odo",
     "privacy": "public",
     "uploaded_at": "2026-12-05T00:15:56+00:00"
+  },
+  {
+    "number": 44,
+    "key": "fit:Afghanistan|Michigan",
+    "format": "fit",
+    "category": null,
+    "countries": [
+      "Afghanistan",
+      "Michigan"
+    ],
+    "date": "2026-12-05",
+    "title": "[44] Viewer request: How many Michigans fit in Afghanistan? 🌍",
+    "title_style": "fit_classic",
+    "ending": "short_tail",
+    "teaser": null,
+    "answer": "About 4 (by area: Afghanistan 642,000 km² ÷ Michigan 146,000 km²).",
+    "video_id": "rIGkihlB1OU",
+    "privacy": "public",
+    "uploaded_at": "2026-12-05T12:15:47+00:00"
   }
 ]

@@ -788,5 +788,26 @@
    "About 4,200 km from end to end"
   ],
   "image": "img/43-what-if-chile-were-in-africa.jpg"
+ },
+ {
+  "number": 44,
+  "slug": "44-how-many-michigans-fit-inside-afghanistan",
+  "format": "fit",
+  "video_id": "rIGkihlB1OU",
+  "uploaded_at": "2026-12-05T12:15:47+00:00",
+  "question": "How many Michigans fit inside Afghanistan?",
+  "choices": [
+   "4",
+   "7",
+   "11"
+  ],
+  "answer": 0,
+  "result": "About 4 Michigans!",
+  "details": [
+   "Afghanistan: 642,000 km²",
+   "Michigan: 146,000 km²",
+   "642,000 km² ÷ 146,000 km² ≈ 4"
+  ],
+  "image": "img/44-how-many-michigans-fit-inside-afghanistan.jpg"
  }
 ]
