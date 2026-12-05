@@ -19,6 +19,8 @@ NAMES = {f["properties"]["NAME"] for f in FEATS}
 # アメリカの州(2026-12-02〜、tools/prepare_states.py)。地図の下地には描かず、お題に出るときだけ使う。
 # 面積は国勢調査局の陸地の面積(LAND_KM2)を使う(Natural Earth の形は湖を切り抜いてあるが、細かい水面は残る)
 STATE_FEATS = json.loads((DATA.parent / "states.geojson").read_text())["features"]
+# 日本の都道府県(2026-12-05〜、tools/prepare_prefectures.py)。州と同じ扱い。面積は国土地理院の面積(LAND_KM2)
+STATE_FEATS += json.loads((DATA.parent / "prefectures.geojson").read_text())["features"]
 STATE_NAMES = {f["properties"]["NAME"] for f in STATE_FEATS}
 MAIN_BODY_GAP_KM = 500    # 本体の島からこれ以内の島を、同じ「本体」とみなす(遠くの海外領土を除くため)
 

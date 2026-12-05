@@ -149,6 +149,18 @@ REGIONS = [
 # アメリカの州(2026-12-02〜)。ふだんの候補(*_candidates)には入れず、視聴者のリクエストのときだけ出す
 # (viewer_requests.candidates の「2か国で作る」道)。面積は国勢調査局の陸地の面積(geo.area_km2)
 STATES = {n: (n, n, n + "s") for n in sorted(geo.STATE_NAMES - set(geo.NAMES))}
+# 日本の都道府県は「Osaka Prefecture」のように読む(東京は Tokyo)
+PREFECTURES = {f["properties"]["NAME"] for f in geo.STATE_FEATS if f["properties"].get("KIND") == "prefecture"}
+for _n in PREFECTURES:
+    STATES[_n] = (_n, _n if _n == "Tokyo" else f"{_n} Prefecture", f"{_n}s")
+
+# 州・都道府県を、ふだんの比べっこ・何個入る？にも出すか(12/5 の議題11)。WTB のルートアートの実験が終わってから True にする
+STATES_IN_POOL = False
+
+
+def pool():
+    """ふだんの出題に使う国(と、STATES_IN_POOL なら州・都道府県)。"""
+    return list(C) + (list(STATES) if STATES_IN_POOL else [])
 
 
 def info(n):
@@ -179,7 +191,7 @@ def lat_of(n):
 def compare_candidates():
     """(A, B, 得点)。A は地図では大きく見えるが本当は小さい国(極に近い)、B は赤道に近い大きい国。"""
     out = []
-    names = [n for n in C if _ok_size(n)]
+    names = [n for n in pool() if _ok_size(n)]
     for a in names:
         for b in names:
             if a == b or abs(lat_of(a)) < abs(lat_of(b)) + 15:
@@ -204,10 +216,10 @@ FIT_BIG = {("Russia", "Dominican Rep.")}   # 約350個(12/2 のリクエスト)
 def fit_candidates():
     """(B 大きい国, S 小さい国, 得点)。B はまとまった形(いちばん大きな島が本体の大部分)。"""
     out = []
-    bigs = [n for n in C if _ok_size(n) and geo.ring_area_km2(max(geo.body(n), key=geo.ring_area_km2))
+    bigs = [n for n in pool() if _ok_size(n) and geo.ring_area_km2(max(geo.body(n), key=geo.ring_area_km2))
             >= 0.85 * geo.body_area_km2(n)]
     # 並べる側は、ひとまとまりの形の国だけ(離れた大きな島があると、地図のあちこちに破片が散らばる)
-    smalls = [n for n in C if _ok_size(n) and C[n][2] and geo.compact_share(n) >= 0.9]
+    smalls = [n for n in pool() if _ok_size(n) and info(n)[2] and geo.compact_share(n) >= 0.9]
     for b in bigs:
         for s in smalls:
             if b == s:

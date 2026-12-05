@@ -56,6 +56,14 @@ def aliases():
         other = json.loads((ROOT / "data" / "country_names.json").read_text())["names"]
     except (OSError, ValueError, KeyError):
         other = {}
+    # 州・都道府県のほかの言語の名前(NAME_JA など)。「大阪府」「大阪」のどちらでも
+    for f in geo.STATE_FEATS:
+        p = f["properties"]
+        for k in ("NAME_JA", "NAME_ES", "NAME_FR", "NAME_DE", "NAME_PT"):
+            s = p.get(k)
+            if s:
+                for v in {s, s[:-1] if p.get("KIND") == "prefecture" and s[-1] in "都府県" else s}:
+                    other.setdefault(p["NAME"], []).append(v)
     for n, alts in other.items():
         for s in alts:
             out.setdefault(unicodedata.normalize("NFKC", s).lower(), n)
