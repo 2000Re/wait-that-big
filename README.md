@@ -364,3 +364,16 @@ Kashmir are disputed」と出す(どちらが正しいとは言わない)。注�
   「OpenStreetMap { Data © OpenStreetMap contributors, Rendering © EOX and MapServer }」と書く
 - 負荷: タイルは `route_cache/` に保存し(GitHub Actions では actions/cache で引き継ぐ)、通信は1本ずつ0.3秒以上あける。経路検索は1回の試しで1回
 - 試す: `python make_short.py --tts dummy --format route --out /tmp/x`
+
+## 通常動画を「地図に引き伸ばされている国トップ5」に(2026-12-05〜、`rankings.py`)
+
+11/30 のサンプルが好評だったので、12問のクイズ(True Size Challenge)をやめて、ランキングの形にした(`longform.LONG_FORMAT = "ranking"`。
+`--quiz` で前のクイズも作れる)。約80秒。毎週 `rankings.RANKINGS` を順に回す(世界トップ5 → 6〜10位 → アジア → 南北アメリカ → 南半球 → ヨーロッパ。
+全部出したら最初から)。
+
+- 引き伸ばされ方 = メルカトル図での本当の場所の見かけの面積 ÷ 同じ形を赤道まで動かしたときの見かけの面積(地図データから計算)
+- 本体が国全体の97%未満の国(アラスカ・ハワイのあるアメリカなど)は入れない。グリーンランドは「デンマークの自治領」と添える
+- 5位から1位へ、国を赤道まで動かして「地図では赤道の何倍に見えるか」を言う。チャプター・サムネイル(1位の場面)つき
+- 投稿記録(`longform_history.json`)の `ranking` にランキングの key。再生リストは「Stretched by the Map: Top 5 Rankings」
+- クイズの1問を切り出す予告編の Short はやめた(`make_short.TEASER_ENABLED = False`)。Shorts の説明欄には今週の通常動画の題名とリンクを出す
+- 試す: `python longform.py --history longform_history.json --tts dummy --out out_long`

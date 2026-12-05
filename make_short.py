@@ -69,9 +69,10 @@ def latest_long():
     if not hist:
         return None
     h = max(hist, key=lambda x: x["number"])
-    return h["number"], f"https://youtu.be/{h['video_id']}"
+    return h["number"], f"https://youtu.be/{h['video_id']}", (h.get("title") or "").rstrip(" 🌍") + ":"
 
 
+TEASER_ENABLED = False  # 2026-12-05 に通常動画をクイズからランキングに変えたので、1問を切り出す予告編は出さない
 TEASER_DAYS = 3        # 通常動画を投稿してからこの日数のうちに、予告編の Short を1本出す
 
 
@@ -79,6 +80,8 @@ def teaser_plan(history, now=None):
     """(通常動画の番号, URL, お題, 何問目, 問題の数) か None。
     いちばん新しい通常動画を投稿してから TEASER_DAYS 日以内で、まだ予告編を出していなければ、その動画の問題から
     1問(反応のよい「何個入る？」を優先)を選ぶ。その1問は答えまで見せ、最後に「残りは通常動画で」と誘う。"""
+    if not TEASER_ENABLED:
+        return None
     now = now or datetime.now(TZ)
     try:
         hist = json.loads((HERE / "longform_history.json").read_text() or "[]")
@@ -128,7 +131,7 @@ def promo_lines():
     out = []
     lg = latest_long()
     if lg:
-        out += [f"▶️ Try the full 12-round True Size Challenge #{lg[0]}: {lg[1]}", ""]
+        out += [f"▶️ This week's long video — {lg[2]} {lg[1]}", ""]
     out += ["More quizzes from the same creator:"] + [f"{t}: {u}" for t, u in SISTERS] + [""]
     return out
 
