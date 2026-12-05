@@ -757,5 +757,25 @@
     "video_id": "dCvjYjK1tf8",
     "privacy": "public",
     "uploaded_at": "2026-12-04T12:15:39+00:00"
+  },
+  {
+    "number": 43,
+    "key": "overlay:Chile|Africa",
+    "format": "overlay",
+    "category": null,
+    "countries": [
+      "Chile",
+      "Libya",
+      "Zambia"
+    ],
+    "date": "2026-12-05",
+    "title": "[43] Drop Chile on Africa: where does it reach? 🌍",
+    "title_style": "overlay_drop",
+    "ending": "short_tail",
+    "teaser": null,
+    "answer": "It would stretch from Libya to Zambia — about 4,200 km.",
+    "video_id": "Z4krj1r0odo",
+    "privacy": "public",
+    "uploaded_at": "2026-12-05T00:15:56+00:00"
   }
 ]

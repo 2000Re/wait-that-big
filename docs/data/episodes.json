@@ -773,5 +773,20 @@
    "About the same size as Zimbabwe (389,000 km²)"
   ],
   "image": "img/42-which-country-is-this.jpg"
+ },
+ {
+  "number": 43,
+  "slug": "43-what-if-chile-were-in-africa",
+  "format": "overlay",
+  "video_id": "Z4krj1r0odo",
+  "uploaded_at": "2026-12-05T00:15:56+00:00",
+  "question": "What if Chile were in Africa?",
+  "choices": [],
+  "answer": null,
+  "result": "Chile would stretch from Libya to Zambia.",
+  "details": [
+   "About 4,200 km from end to end"
+  ],
+  "image": "img/43-what-if-chile-were-in-africa.jpg"
  }
 ]
