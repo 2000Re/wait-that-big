@@ -85,7 +85,8 @@ AREA_NOTES = {"Denmark": "Denmark = mainland Denmark only (not counting Greenlan
 KASHMIR_NOTE = "Borders shown as currently administered (Natural Earth); parts of Kashmir are disputed"
 AREA_NOTES.update({n: KASHMIR_NOTE for n in ("India", "Pakistan", "China")})
 AREA_NOTES.update({n: f"{n} = land area only (U.S. Census Bureau), not counting lakes or coastal waters"
-                   for n in K.STATES})
+                   for n in K.STATES if n not in K.PREFECTURES})
+AREA_NOTES.update({n: "Prefecture areas: Geospatial Information Authority of Japan (July 2026)" for n in K.PREFECTURES})
 NOTE = ""            # 今の回の注記(make_short.py が入れる)。画面の下の出典の行の上に出す
 NOTE_SHIFT = 28
 
@@ -216,6 +217,8 @@ def compare(c, tts, out, rng):
 
 
 def fmt_area(km2):
+    if km2 < 20_000:                       # 小さい面積(都道府県・小さな国)は百の位まで(2,199.94 → 2,200)
+        return f"{round(km2, -2):,.0f} km²"
     return f"{km2 / 1e6:.2f} million km²" if km2 >= 1e6 else f"{km2 / 1e3:,.0f},000 km²"
 
 
