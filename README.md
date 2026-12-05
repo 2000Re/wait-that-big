@@ -377,3 +377,11 @@ Kashmir are disputed」と出す(どちらが正しいとは言わない)。注�
 - 投稿記録(`longform_history.json`)の `ranking` にランキングの key。再生リストは「Stretched by the Map: Top 5 Rankings」
 - クイズの1問を切り出す予告編の Short はやめた(`make_short.TEASER_ENABLED = False`)。Shorts の説明欄には今週の通常動画の題名とリンクを出す
 - 試す: `python longform.py --history longform_history.json --tts dummy --out out_long`
+
+## 12/5 の議題7・9(2026-12-05〜)
+
+- **議題9 英語以外の国名**: コメントの国名を、Natural Earth の25言語の国名(`data/country_names.json`。日本語・ロシア語・インドネシア語・
+  ベトナム語・スペイン語など)でも拾う。漢字・かな・ハングル・タイ文字の国名は、前後に空白がなくても拾う(「日本とベトナム」)。
+  綴りの違い(「Казакстан」)までは拾わない。動画は変わらないので、1チャンネル1つずつの決まりの外で入れた
+- **議題7 大きな「何個入る？」**: リクエストの「何個入る？」は、ふだんの範囲(3.6〜30個)を超えても作る(`catalog.FIT_BIG` に書かなくてよい)。
+  並べる時間のため `viewer_requests.FIT_REQUEST_MAX`(400個)まで。それより多ければ比べっこにする

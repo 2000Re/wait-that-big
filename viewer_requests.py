@@ -26,6 +26,9 @@ import geo
 
 ROOT = Path(__file__).resolve().parent
 FILE = ROOT / "requests.json"
+# リクエストの「何個入る？」は、ふだんの範囲(3.6〜30個)を超えても作る(議題7、2026-12-05)。ただし並べるのに時間がかかるので
+# FIT_REQUEST_MAX 個まで(ロシアにドミニカ共和国の約350個で約6分)。それより多ければ比べっこにする
+FIT_REQUEST_MAX = 400
 
 # コメントでよく使われる別の言い方 → Natural Earth の名前
 EXTRA = {
@@ -47,10 +50,21 @@ def aliases():
             if not s:
                 continue
             out[s.lower()] = n
+    # ほかの言語の国名(2026-12-05〜、data/country_names.json。Natural Earth の NAME_JA・NAME_RU など25言語)。
+    # 英語の言い方が先(同じ綴りがあれば英語の国を優先)
+    try:
+        other = json.loads((ROOT / "data" / "country_names.json").read_text())["names"]
+    except (OSError, ValueError, KeyError):
+        other = {}
+    for n, alts in other.items():
+        for s in alts:
+            out.setdefault(unicodedata.normalize("NFKC", s).lower(), n)
     out.update(EXTRA)
     return out
 
 
+# 単語の間に空白を入れない文字(漢字・かな・ハングル・タイ文字)。これを含む言い方は、前後の文字を気にせず探す
+NO_SPACE = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\u0e00-\u0e7f]")
 ALIASES = aliases()
 
 
@@ -65,13 +79,15 @@ def find_in_text(text):
     text = unicodedata.normalize("NFKC", text)
     low = " " + re.sub(r"[^\w' .-]", " ", text.lower()) + " "
     for alias in sorted(ALIASES, key=len, reverse=True):
-        if len(alias) < 3 and alias not in ("uk", "us"):
+        cjk = bool(NO_SPACE.search(alias))
+        if len(alias) < (2 if cjk else 3) and alias not in ("uk", "us"):
             continue
-        if re.search(rf"(?<![\w]){re.escape(alias)}(?![\w])", low):
+        pat = re.escape(alias) if cjk else rf"(?<![\w]){re.escape(alias)}(?![\w])"
+        if re.search(pat, low):
             n = ALIASES[alias]
             if n not in found:
                 found.append(n)
-            low = re.sub(rf"(?<![\w]){re.escape(alias)}(?![\w])", " ", low)
+            low = re.sub(pat, " ", low)
     return found
 
 
@@ -96,7 +112,7 @@ def candidates(fmt, names, used=()):
         if fmt == "compare" and r >= 1.05:      # ほぼ同じ大きさでも「約1.1倍」と言える
             # 小さい方(a)を大きい方(b)の上へ動かす(episodes.compare は b の方が大きい前提)
             out = [dict(format="compare", key=f"compare:{small}|{big}", a=small, b=big, score=0)]
-        elif fmt == "fit" and round(r) >= 2 and K.info(small)[2] and geo.compact_share(small) >= 0.9:
+        elif fmt == "fit" and 2 <= round(r) <= FIT_REQUEST_MAX and K.info(small)[2] and geo.compact_share(small) >= 0.9:
             out = [dict(format="fit", key=f"fit:{big}|{small}", big=big, small=small, score=0)]
         out = [c for c in out if c["key"] not in used]
     return sorted(out, key=lambda c: -c["score"])
