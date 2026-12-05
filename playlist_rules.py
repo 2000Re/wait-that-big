@@ -4,6 +4,8 @@ HISTORIES = ["upload_history.json", "longform_history.json"]
 LISTS = {
     "long": ("True Size Challenge: Full Map Quizzes",
              "12-round true-size map quizzes: which country is bigger, and how many fit inside? New episode every week."),
+    "ranking": ("Stretched by the Map: Top 5 Rankings",
+                "Which places does the flat world map stretch the most? Each one is moved to the equator at its true size."),
     "compare": ("Which Is Bigger? True Size Country Quiz",
                 "Two countries that look the same size on the map. Which one is really bigger?"),
     "fit": ("How Many Fit? True Size Country Quiz",
@@ -22,6 +24,6 @@ LISTS["space_area"] = LISTS["space"]
 
 def for_record(rec):
     if "keys" in rec:                       # longform_history.json(通常動画)
-        return [LISTS["long"]]
+        return [LISTS["ranking"] if rec.get("ranking") else LISTS["long"]]
     fmt = rec.get("format")
     return [LISTS[fmt]] if fmt in LISTS else []
