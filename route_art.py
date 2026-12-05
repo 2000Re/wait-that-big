@@ -147,8 +147,19 @@ def plan(country, city, log=print):
     return None
 
 
-def choices_for(country, rng):
-    wrong = rng.sample([n for n in COUNTRIES if n != country and n in K.C], 2)
+# 街のある国(Natural Earth の名前)。外れの選択肢に入れない(メキシコシティの回に「Mexico」が出ると紛らわしいため。2026-12-05)
+CITY_COUNTRY = {
+    "Tokyo": "Japan", "Paris": "France", "London": "United Kingdom", "Berlin": "Germany", "Madrid": "Spain",
+    "Rome": "Italy", "Chicago": "United States of America", "Houston": "United States of America",
+    "Los Angeles": "United States of America", "Dallas": "United States of America", "Phoenix": "United States of America",
+    "Mexico City": "Mexico", "São Paulo": "Brazil", "Buenos Aires": "Argentina", "Jakarta": "Indonesia",
+    "Bangkok": "Thailand", "Seoul": "South Korea", "Warsaw": "Poland", "Toronto": "Canada", "New Delhi": "India",
+}
+
+
+def choices_for(country, rng, city=None):
+    home = CITY_COUNTRY.get(city)
+    wrong = rng.sample([n for n in COUNTRIES if n not in (country, home) and n in K.C], 2)
     opts = [country] + wrong
     rng.shuffle(opts)
     return opts, opts.index(country)
@@ -161,7 +172,7 @@ def render(c, tts, out, rng, E):
     if not p:
         return None
     route, target, KM, HRS = p["route"], p["target"], p["km"], p["hours"]
-    names, correct = choices_for(country, rng)
+    names, correct = choices_for(country, rng, city)
     labels = [K.short(n) for n in names]
     say = [K.cap(K.spoken(n)) for n in names]
     hrs = round(HRS * 2) / 2
