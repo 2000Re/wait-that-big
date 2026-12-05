@@ -31,6 +31,10 @@ class TokenInvalid(Exception):
     pass
 
 
+# Shorts のサムネイルを API で設定する(shorts_thumb.py、12/5 の議題8)。チャンネルの実験が終わってから True にする
+SHORTS_THUMBNAIL = False
+
+
 def set_output(name, value):
     """GitHub Actions のステップ出力に書く(ローカル実行時は何もしない)。"""
     path = os.environ.get("GITHUB_OUTPUT")
@@ -189,6 +193,13 @@ def main():
     # 合う再生リストに入れる(playlists.py・playlist_rules.py)。失敗しても投稿は止めない
     import playlists
     playlists.add_after_upload(token, history[-1])
+
+    if SHORTS_THUMBNAIL:                    # 処理が終わるのを待ってからサムネイルを設定する(失敗しても投稿は止めない)
+        try:
+            import shorts_thumb
+            shorts_thumb.set_after_upload(token, video_id, out)
+        except Exception as e:
+            print(f"警告: Shorts のサムネイル: {e}", file=sys.stderr)
 
     # 視聴者のリクエストの回なら、requests.json に済みと書く(viewer_requests.py。ここは標準ライブラリだけで書く)
     if meta.get("request_id") is not None:
