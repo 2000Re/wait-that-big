@@ -155,7 +155,7 @@ for _n in PREFECTURES:
     STATES[_n] = (_n, _n if _n == "Tokyo" else f"{_n} Prefecture", f"{_n}s")
 
 # 州・都道府県を、ふだんの比べっこ・何個入る？にも出すか(12/5 の議題11)。WTB のルートアートの実験が終わってから True にする
-STATES_IN_POOL = False
+STATES_IN_POOL = True
 
 
 def pool():
