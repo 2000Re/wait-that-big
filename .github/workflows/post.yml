@@ -63,6 +63,12 @@ jobs:
           cache: pip
       - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg
       - run: pip install -r requirements.txt
+      # ルートアート(route_art.py)の地図のタイルを、回をまたいで使い回す(配信元に負荷をかけない)
+      - uses: actions/cache@v4
+        with:
+          path: route_cache
+          key: route-cache-${{ github.run_id }}
+          restore-keys: route-cache-
       - name: Generate video
         env:
           GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
