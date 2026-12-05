@@ -72,6 +72,8 @@ def candidates():
         if n not in K.C or n in K.SHAPE_EXCLUDE and n != "India":
             continue
         for city in CITIES:
+            if CITY_COUNTRY.get(city) == n:      # 街のある国を、その街で描かない(例: ローマでイタリア。街の名前が答えの手がかりになる)
+                continue
             out.append(dict(format="route", key=f"route:{n}|{city}", country=n, region=city, score=1.0))
     return out
 
