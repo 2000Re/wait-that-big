@@ -15,6 +15,8 @@ LISTS = {
     "space": ("True Size in Space: Planets, Moons and Countries",
               "Countries compared with planets, moons and dwarf planets at the same scale."),
 }
+LISTS["route"] = ("Route Art: Countries Drawn With Bike Routes",
+                  "Bike routes on real city streets that trace the shape of a country. Can you guess which one?")
 LISTS["space_area"] = LISTS["space"]
 
 

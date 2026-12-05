@@ -16,7 +16,7 @@ import random
 
 import geo
 
-FORMATS = ["compare", "fit", "overlay", "space", "shape", "space_area"]
+FORMATS = ["compare", "fit", "overlay", "space", "shape", "space_area", "route"]
 
 # 主役にする国: データ上の名前 → (短い名前[題名・ボタン], 読み上げ[冠詞つき], 複数形[何個入る？で使う。不自然なら None])
 # 国境に争いのある国・地域(台湾、イスラエル、モロッコ、西サハラ、コソボなど)は主役にしない
@@ -371,7 +371,8 @@ def similar_size(n):
 
 
 CANDIDATES = {"compare": compare_candidates, "fit": fit_candidates, "overlay": overlay_candidates,
-              "space": space_candidates, "shape": shape_candidates, "space_area": space_area_candidates}
+              "space": space_candidates, "shape": shape_candidates, "space_area": space_area_candidates,
+              "route": lambda: __import__("route_art").candidates()}     # ルートアート(route_art.py)
 
 
 def countries_of(c):
@@ -396,6 +397,21 @@ CYCLE_START = 15        # この番号の回から CYCLE を使う(それまで�
 def next_format(history):
     """次の回の形式。番号が CYCLE_START 以降は CYCLE の順。前の回と同じ形式が続くときは1つ先に進める。"""
     number = max([h.get("number", 0) for h in history], default=0) + 1
+    if route_due(number):
+        return "route"
+    return cycle_format(history, number)
+
+
+ROUTE_START = 44          # ルートアートは #44 以降の、番号を4で割った余りが3の回(4本に1本。2026-12-05〜)
+
+
+def route_due(number):
+    return number >= ROUTE_START and number % 4 == 3
+
+
+def cycle_format(history, number=None):
+    """ルートアートでないときの形式(CYCLE の順)。ルートアートが作れなかった回も、これに戻す。"""
+    number = number or max([h.get("number", 0) for h in history], default=0) + 1
     if number >= CYCLE_START:
         fmt = CYCLE[(number - CYCLE_START) % len(CYCLE)]
         last = history[-1].get("format") if history else None

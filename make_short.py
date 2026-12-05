@@ -145,12 +145,14 @@ def description(info, number, fmt=None, requested=False, teaser=None):
         "",
         f"Answer: {info['answer']}",
         "",
-        SPACE_NOTE if fmt == "space" else SPACE_AREA_NOTE if fmt == "space_area" else MAP_NOTES[number % len(MAP_NOTES)],
+        SPACE_NOTE if fmt == "space" else SPACE_AREA_NOTE if fmt == "space_area" else
+        __import__("route_art").NOTE if fmt == "route" else MAP_NOTES[number % len(MAP_NOTES)],
         "",
         f"More true-size quizzes: {SITE}/",
         "",
         *promo_lines(),
-        "Map data: Natural Earth (public domain)." + (" Sizes: NASA." if fmt == "space" else "")
+        (__import__("route_art").DESCRIPTION_CREDIT if fmt == "route" else "Map data: Natural Earth (public domain).")
+        + (" Sizes: NASA." if fmt == "space" else "")
         + (" Sizes: NASA. Country areas: CIA World Factbook." if fmt == "space_area" else ""),
         "",
         HASHTAGS,
@@ -229,6 +231,11 @@ def main():
             break
         print("  このお題は成り立たないので、別のお題にします")
         tried.append(c["key"])
+        if c["format"] == "route" and sum(k.startswith("route:") for k in tried) >= 2 and args.format == "auto" \
+                and not args.key:
+            # ルートアートが2回続けて作れなければ(経路検索の失敗・形が崩れる)、いつもの形式の回にする(投稿は止めない)
+            fmt = K.cycle_format(history, number)
+            print(f"  ルートアートをやめて、{fmt} の回にします")
         if teaser:                                # 予告編のお題が作れなければ、ふつうの回にする(投稿は止めない)
             print("  予告編をやめて、ふつうの回にします")
             teaser, args.key, M.OVERLAY = None, None, None

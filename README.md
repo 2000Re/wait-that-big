@@ -346,3 +346,21 @@ stats.md の「視聴者の国」で、アメリカ 52%・インドネシア 14%
 インド・パキスタン・中国が出る回は、画面の下と説明欄に「Borders shown as currently administered (Natural Earth); parts of
 Kashmir are disputed」と出す(どちらが正しいとは言わない)。注記が2つ重なるときは1行ずつに分ける(`episodes.note_lines`)。
 
+
+## ルートアート(2026-12-05〜、形式 `route`、`route_art.py`)
+
+街の本当の道をたどる自転車のルートで国の形を描き、「どの国？」を3択で当てる。#44 以降の、番号を4で割った余りが3の回
+(`catalog.route_due`、4本に1本。#47 から)。ほかの回と比べる新しい形式の実験なので、10本くらいたまるまでほかの変更は入れない。
+
+- 流れ: 「This bike route through Tokyo draws a country. Can you guess which one?」→ 3択 → 約10秒かけて線が伸びる(距離の数字が増える)
+  → 答えで国の形を金色で重ね、距離と自転車での時間を言う → 「Which city should we draw in next?」
+- 国の形: Natural Earth のいちばん大きい輪(本土。イギリスはグレートブリテン島)を、長い方 9 km に縮める。形のはっきりした国だけ(`route_art.COUNTRIES`)
+- 街: `route_art.CITIES` の20の街(中心の経緯度)
+- ルート: 輪郭に沿って70の通過点を置き、OSRM(FOSSGIS の routing.openstreetmap.de、自転車)でつなぐ。距離と時間は経路検索の結果のまま
+  (実際に走ったわけではない。説明欄にそう書く)
+- 出来の判定: ルートと輪郭の平均の離れが形の大きさの2%以下、ルートの長さが輪郭の2.2倍以下。だめなら中心を2 kmずらして試す(3回まで)。
+  ルートアートが2つ続けて作れなければ、その回はいつもの形式にする(投稿は止めない)
+- 地図: EOX::Maps の OpenStreetMap 地図(osm_3857)。利用条件は出典の表示(WMTSCapabilities の AccessConstraints)。画面と説明欄に
+  「OpenStreetMap { Data © OpenStreetMap contributors, Rendering © EOX and MapServer }」と書く
+- 負荷: タイルは `route_cache/` に保存し(GitHub Actions では actions/cache で引き継ぐ)、通信は1本ずつ0.3秒以上あける。経路検索は1回の試しで1回
+- 試す: `python make_short.py --tts dummy --format route --out /tmp/x`

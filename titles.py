@@ -16,6 +16,12 @@ TITLES = {
         ("true_size", "True size: {a} vs {b}. Which is bigger? 🌍"),
         ("surprise", "{a} or {b}? The answer will surprise you 🌍"),
     ],
+    "route": [
+        ("which", "Which country does this {city} bike route draw? 🚲"),
+        ("hide", "{city}'s streets hide a country. Can you spot it? 🚲"),
+        ("draws", "This bike route through {city} draws a country 🚲"),
+        ("guess", "Guess the country drawn with {city}'s streets 🗺️"),
+    ],
     "fit": [
         ("classic", "How many {plural} fit in {big}? 🌍"),
         ("guess", "Guess how many {plural} fit inside {big} 🌍"),

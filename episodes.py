@@ -50,6 +50,9 @@ LINES = {
                   "How far would {m} reach in {region}?"],
     "q_shape": ["Which country is this?", "Can you name this country by its shape?", "Whose outline is this?",
                 "Guess the country from its shape!"],
+    "outro_route": ["Which city should we draw in next? Tell us in the comments!",
+                    "Name a city and a country for the next route!", "Did you spot it before the end?",
+                    "Which country should we draw next? Tell me below!"],
     "outro_shape": ["Which shape should we try next?", "Did you get it from the shape alone?",
                     "Was it easy or hard? Tell me below!", "Name a country for the next shape quiz!"],
     "q_space_area": ["Which is bigger: all of {a}'s surface, or {b}?", "{b}, or the whole surface of {a}? Which is bigger?",
@@ -1001,4 +1004,11 @@ def space_area(c, tts, out, rng):
         countries=[n], tags=[bs_label, cs, "space", "solar system", "surface area"], seconds=end, lines=lines)
 
 
-RENDER = {"compare": compare, "fit": fit, "overlay": overlay, "space": space, "shape": shape, "space_area": space_area}
+def route(c, tts, out, rng):
+    import sys
+    import route_art
+    return route_art.render(c, tts, out, rng, sys.modules[__name__])
+
+
+RENDER = {"compare": compare, "fit": fit, "overlay": overlay, "space": space, "shape": shape, "space_area": space_area,
+          "route": route}
