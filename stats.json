@@ -1,7 +1,7 @@
 {
  "1": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 16,
    "averageViewPercentage": 89.28,
    "subscribersGained": 2,
@@ -29,8 +29,8 @@
    "views": 1438
   },
   "latest": {
-   "age_h": 497,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 520,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 3,
    "likes": 17,
    "views": 1463
@@ -39,11 +39,11 @@
  },
  "10": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 11,
-   "averageViewPercentage": 97.96,
+   "averageViewPercentage": 97.95,
    "subscribersGained": 0,
-   "views": 3241
+   "views": 3242
   },
   "day1": {
    "age_h": 38,
@@ -67,8 +67,8 @@
    "views": 3228
   },
   "latest": {
-   "age_h": 399,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 422,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 3,
    "likes": 18,
    "views": 3242
@@ -77,7 +77,7 @@
  },
  "11": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 15,
    "averageViewPercentage": 79.88,
    "subscribersGained": 1,
@@ -105,8 +105,8 @@
    "views": 1590
   },
   "latest": {
-   "age_h": 382,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 405,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 1,
    "likes": 20,
    "views": 1599
@@ -115,7 +115,7 @@
  },
  "12": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 12,
    "averageViewPercentage": 84.18,
    "subscribersGained": 3,
@@ -143,8 +143,8 @@
    "views": 1722
   },
   "latest": {
-   "age_h": 374,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 397,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 3,
    "likes": 19,
    "views": 1729
@@ -153,11 +153,11 @@
  },
  "13": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 16,
-   "averageViewPercentage": 89.37,
+   "averageViewPercentage": 89.35,
    "subscribersGained": 1,
-   "views": 3137
+   "views": 3138
   },
   "day1": {
    "age_h": 24,
@@ -181,8 +181,8 @@
    "views": 3125
   },
   "latest": {
-   "age_h": 360,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 383,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 2,
    "likes": 34,
    "views": 3138
@@ -191,11 +191,11 @@
  },
  "14": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 14,
-   "averageViewPercentage": 91.09,
+   "averageViewPercentage": 91.03,
    "subscribersGained": 2,
-   "views": 2687
+   "views": 2692
   },
   "day1": {
    "age_h": 44,
@@ -219,8 +219,8 @@
    "views": 2664
   },
   "latest": {
-   "age_h": 357,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 381,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 1,
    "likes": 18,
    "views": 2694
@@ -229,11 +229,11 @@
  },
  "15": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 11,
-   "averageViewPercentage": 102.93999999999998,
+   "averageViewPercentage": 103.05,
    "subscribersGained": 8,
-   "views": 5276
+   "views": 5281
   },
   "day1": {
    "age_h": 47,
@@ -257,21 +257,21 @@
    "views": 5254
   },
   "latest": {
-   "age_h": 337,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 360,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 2,
    "likes": 51,
-   "views": 5281
+   "views": 5285
   },
   "video_id": "2PXVhnNkgAQ"
  },
  "16": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 21,
    "averageViewPercentage": 105.69999999999999,
    "subscribersGained": 2,
-   "views": 3499
+   "views": 3500
   },
   "day1": {
    "age_h": 44,
@@ -295,8 +295,8 @@
    "views": 3487
   },
   "latest": {
-   "age_h": 334,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 357,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 6,
    "likes": 33,
    "views": 3500
@@ -305,11 +305,11 @@
  },
  "17": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 16,
    "averageViewPercentage": 84.42,
    "subscribersGained": 0,
-   "views": 1937
+   "views": 1938
   },
   "day1": {
    "age_h": 52,
@@ -333,8 +333,8 @@
    "views": 1925
   },
   "latest": {
-   "age_h": 313,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 336,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 1,
    "likes": 12,
    "views": 1938
@@ -343,11 +343,11 @@
  },
  "18": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 11,
-   "averageViewPercentage": 103.68000000000002,
+   "averageViewPercentage": 103.63,
    "subscribersGained": 2,
-   "views": 2393
+   "views": 2394
   },
   "day1": {
    "age_h": 49,
@@ -371,8 +371,8 @@
    "views": 2381
   },
   "latest": {
-   "age_h": 310,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 333,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 4,
    "likes": 16,
    "views": 2394
@@ -381,11 +381,11 @@
  },
  "19": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 18,
    "averageViewPercentage": 81.91,
    "subscribersGained": 0,
-   "views": 2408
+   "views": 2409
   },
   "day1": {
    "age_h": 28,
@@ -409,8 +409,8 @@
    "views": 2394
   },
   "latest": {
-   "age_h": 289,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 312,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 1,
    "likes": 32,
    "views": 2409
@@ -419,11 +419,11 @@
  },
  "2": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 16,
-   "averageViewPercentage": 100.36,
+   "averageViewPercentage": 100.34999999999998,
    "subscribersGained": 8,
-   "views": 3003
+   "views": 3005
   },
   "day1": {
    "age_h": 36,
@@ -447,8 +447,8 @@
    "views": 2983
   },
   "latest": {
-   "age_h": 495,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 518,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 2,
    "likes": 25,
    "views": 3005
@@ -457,7 +457,7 @@
  },
  "20": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 16,
    "averageViewPercentage": 66.82,
    "subscribersGained": 2,
@@ -485,8 +485,8 @@
    "views": 1267
   },
   "latest": {
-   "age_h": 286,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 309,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 2,
    "likes": 14,
    "views": 1280
@@ -495,11 +495,11 @@
  },
  "21": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 30,
-   "averageViewPercentage": 192.66,
+   "averageViewPercentage": 192.41,
    "subscribersGained": 1,
-   "views": 2136
+   "views": 2139
   },
   "day1": {
    "age_h": 25,
@@ -523,8 +523,8 @@
    "views": 2130
   },
   "latest": {
-   "age_h": 264,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 287,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 6,
    "likes": 12,
    "views": 2140
@@ -533,11 +533,11 @@
  },
  "22": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 14,
-   "averageViewPercentage": 85.27,
+   "averageViewPercentage": 85.22,
    "subscribersGained": 0,
-   "views": 1997
+   "views": 1998
   },
   "day1": {
    "age_h": 37,
@@ -561,8 +561,8 @@
    "views": 1996
   },
   "latest": {
-   "age_h": 253,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 276,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 1,
    "likes": 12,
    "views": 1999
@@ -571,7 +571,7 @@
  },
  "23": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 21,
    "averageViewPercentage": 105.25999999999999,
    "subscribersGained": 0,
@@ -599,8 +599,8 @@
    "views": 1538
   },
   "latest": {
-   "age_h": 241,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 264,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 0,
    "likes": 12,
    "views": 1540
@@ -609,7 +609,7 @@
  },
  "24": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 12,
    "averageViewPercentage": 94.18,
    "subscribersGained": 1,
@@ -637,8 +637,8 @@
    "views": 1838
   },
   "latest": {
-   "age_h": 229,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 252,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 1,
    "likes": 13,
    "views": 1839
@@ -647,7 +647,7 @@
  },
  "25": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 16,
    "averageViewPercentage": 120.15,
    "subscribersGained": 0,
@@ -675,8 +675,8 @@
    "views": 1644
   },
   "latest": {
-   "age_h": 217,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 240,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 2,
    "likes": 16,
    "views": 1645
@@ -685,11 +685,11 @@
  },
  "26": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 12,
-   "averageViewPercentage": 110.43,
+   "averageViewPercentage": 110.7,
    "subscribersGained": 2,
-   "views": 2212
+   "views": 2217
   },
   "day1": {
    "age_h": 36,
@@ -713,17 +713,17 @@
    "views": 2217
   },
   "latest": {
-   "age_h": 205,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 228,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 3,
    "likes": 9,
-   "views": 2220
+   "views": 2221
   },
   "video_id": "kqDDQGRR9vY"
  },
  "27": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 11,
    "averageViewPercentage": 96.58,
    "subscribersGained": 0,
@@ -751,21 +751,21 @@
    "views": 1632
   },
   "latest": {
-   "age_h": 193,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 216,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 0,
    "likes": 13,
-   "views": 1632
+   "views": 1634
   },
   "video_id": "cXo6TBpayYE"
  },
  "28": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 13,
-   "averageViewPercentage": 84.91,
+   "averageViewPercentage": 84.75,
    "subscribersGained": 0,
-   "views": 2099
+   "views": 2102
   },
   "day1": {
    "age_h": 35,
@@ -789,8 +789,8 @@
    "views": 2104
   },
   "latest": {
-   "age_h": 181,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 204,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 0,
    "likes": 17,
    "views": 2104
@@ -799,7 +799,7 @@
  },
  "29": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 15,
    "averageViewPercentage": 138.22,
    "subscribersGained": 0,
@@ -827,8 +827,8 @@
    "views": 1920
   },
   "latest": {
-   "age_h": 169,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 192,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 0,
    "likes": 3,
    "views": 1920
@@ -837,11 +837,11 @@
  },
  "3": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 11,
    "averageViewPercentage": 94.72,
    "subscribersGained": 1,
-   "views": 2401
+   "views": 2402
   },
   "day1": {
    "age_h": 46,
@@ -865,8 +865,8 @@
    "views": 2389
   },
   "latest": {
-   "age_h": 478,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 501,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 4,
    "likes": 21,
    "views": 2402
@@ -875,11 +875,11 @@
  },
  "30": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 16,
-   "averageViewPercentage": 77.16,
+   "averageViewPercentage": 77.1,
    "subscribersGained": 2,
-   "views": 1322
+   "views": 1325
   },
   "day1": {
    "age_h": 36,
@@ -895,22 +895,29 @@
    "likes": 13,
    "views": 1301
   },
-  "latest": {
-   "age_h": 157,
-   "at": "2026-12-05T00:57:39+00:00",
+  "day7": {
+   "age_h": 180,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 2,
    "likes": 13,
-   "views": 1340
+   "views": 1445
+  },
+  "latest": {
+   "age_h": 180,
+   "at": "2026-12-06T00:03:49+00:00",
+   "comments": 2,
+   "likes": 13,
+   "views": 1445
   },
   "video_id": "9qGe0b8zbJ8"
  },
  "31": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 17,
    "averageViewPercentage": 89.2,
    "subscribersGained": 0,
-   "views": 2706
+   "views": 2709
   },
   "day1": {
    "age_h": 27,
@@ -927,21 +934,21 @@
    "views": 2689
   },
   "latest": {
-   "age_h": 145,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 168,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 0,
    "likes": 11,
-   "views": 2710
+   "views": 2711
   },
   "video_id": "aYzdAi0xm4o"
  },
  "32": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 11,
    "averageViewPercentage": 98.28,
    "subscribersGained": 0,
-   "views": 1627
+   "views": 1628
   },
   "day1": {
    "age_h": 44,
@@ -958,21 +965,21 @@
    "views": 1624
   },
   "latest": {
-   "age_h": 133,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 156,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 1,
    "likes": 12,
-   "views": 1627
+   "views": 1631
   },
   "video_id": "9q48lOzCQc0"
  },
  "33": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 15,
-   "averageViewPercentage": 90.73,
+   "averageViewPercentage": 90.45,
    "subscribersGained": 3,
-   "views": 2454
+   "views": 2480
   },
   "day1": {
    "age_h": 32,
@@ -989,21 +996,21 @@
    "views": 2467
   },
   "latest": {
-   "age_h": 121,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 144,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 8,
    "likes": 18,
-   "views": 2480
+   "views": 2481
   },
   "video_id": "3R_6r0r0Slg"
  },
  "34": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 17,
-   "averageViewPercentage": 63.91,
+   "averageViewPercentage": 63.470000000000006,
    "subscribersGained": 2,
-   "views": 1116
+   "views": 1145
   },
   "day1": {
    "age_h": 51,
@@ -1020,8 +1027,8 @@
    "views": 1132
   },
   "latest": {
-   "age_h": 109,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 132,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 0,
    "likes": 16,
    "views": 1145
@@ -1030,11 +1037,11 @@
  },
  "35": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 13,
-   "averageViewPercentage": 97.29,
+   "averageViewPercentage": 96.94,
    "subscribersGained": 1,
-   "views": 1711
+   "views": 1752
   },
   "day1": {
    "age_h": 39,
@@ -1051,21 +1058,21 @@
    "views": 1781
   },
   "latest": {
-   "age_h": 97,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 120,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 1,
    "likes": 18,
-   "views": 1781
+   "views": 1783
   },
   "video_id": "WqnRRcURSzg"
  },
  "36": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 10,
-   "averageViewPercentage": 99.65,
+   "averageViewPercentage": 99.68,
    "subscribersGained": 0,
-   "views": 1406
+   "views": 1439
   },
   "day1": {
    "age_h": 27,
@@ -1082,21 +1089,21 @@
    "views": 1437
   },
   "latest": {
-   "age_h": 85,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 108,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 1,
    "likes": 14,
-   "views": 1437
+   "views": 1442
   },
   "video_id": "WFdVbRqAfUY"
  },
  "37": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 14,
-   "averageViewPercentage": 92.45,
+   "averageViewPercentage": 92.61,
    "subscribersGained": 0,
-   "views": 1190
+   "views": 1233
   },
   "day1": {
    "age_h": 43,
@@ -1113,21 +1120,21 @@
    "views": 1242
   },
   "latest": {
-   "age_h": 73,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 96,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 7,
    "likes": 14,
-   "views": 1242
+   "views": 1275
   },
   "video_id": "mvh5JiH278A"
  },
  "38": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 17,
-   "averageViewPercentage": 88.86,
+   "averageViewPercentage": 88.42,
    "subscribersGained": 0,
-   "views": 1120
+   "views": 1222
   },
   "day1": {
    "age_h": 31,
@@ -1136,22 +1143,29 @@
    "likes": 12,
    "views": 1183
   },
-  "latest": {
-   "age_h": 61,
-   "at": "2026-12-05T00:57:39+00:00",
+  "day3": {
+   "age_h": 84,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 1,
    "likes": 13,
-   "views": 1229
+   "views": 1258
+  },
+  "latest": {
+   "age_h": 84,
+   "at": "2026-12-06T00:03:49+00:00",
+   "comments": 1,
+   "likes": 13,
+   "views": 1258
   },
   "video_id": "_1KIwVJBczo"
  },
  "39": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 11,
-   "averageViewPercentage": 108.15,
+   "averageViewPercentage": 104.80000000000001,
    "subscribersGained": 0,
-   "views": 1468
+   "views": 2262
   },
   "day1": {
    "age_h": 49,
@@ -1161,17 +1175,17 @@
    "views": 2476
   },
   "latest": {
-   "age_h": 49,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 72,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 3,
-   "likes": 5,
-   "views": 2476
+   "likes": 6,
+   "views": 2622
   },
   "video_id": "YbTNnlHFgPI"
  },
  "4": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 16,
    "averageViewPercentage": 89.45,
    "subscribersGained": 1,
@@ -1199,8 +1213,8 @@
    "views": 1461
   },
   "latest": {
-   "age_h": 471,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 494,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 2,
    "likes": 10,
    "views": 1479
@@ -1208,6 +1222,13 @@
   "video_id": "l5_1vMJlKk4"
  },
  "40": {
+  "analytics": {
+   "at": "2026-12-06T00:03:49+00:00",
+   "averageViewDuration": 16,
+   "averageViewPercentage": 68.75,
+   "subscribersGained": 1,
+   "views": 1130
+  },
   "day1": {
    "age_h": 37,
    "at": "2026-12-05T00:57:39+00:00",
@@ -1216,15 +1237,22 @@
    "views": 1147
   },
   "latest": {
-   "age_h": 37,
-   "at": "2026-12-05T00:57:39+00:00",
-   "comments": 3,
-   "likes": 9,
-   "views": 1147
+   "age_h": 60,
+   "at": "2026-12-06T00:03:49+00:00",
+   "comments": 5,
+   "likes": 12,
+   "views": 1190
   },
   "video_id": "pPX1VQL2J7A"
  },
  "41": {
+  "analytics": {
+   "at": "2026-12-06T00:03:49+00:00",
+   "averageViewDuration": 10,
+   "averageViewPercentage": 91.44,
+   "subscribersGained": 1,
+   "views": 1245
+  },
   "day1": {
    "age_h": 24,
    "at": "2026-12-05T00:57:39+00:00",
@@ -1233,37 +1261,54 @@
    "views": 1518
   },
   "latest": {
-   "age_h": 24,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 47,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 0,
-   "likes": 5,
-   "views": 1518
+   "likes": 6,
+   "views": 1661
   },
   "video_id": "6cpJKTFDwG0"
  },
  "42": {
-  "latest": {
-   "age_h": 13,
-   "at": "2026-12-05T00:57:39+00:00",
+  "day1": {
+   "age_h": 36,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 0,
-   "likes": 9,
-   "views": 1611
+   "likes": 10,
+   "views": 1929
+  },
+  "latest": {
+   "age_h": 36,
+   "at": "2026-12-06T00:03:49+00:00",
+   "comments": 0,
+   "likes": 10,
+   "views": 1929
   },
   "video_id": "dCvjYjK1tf8"
  },
  "43": {
   "latest": {
-   "age_h": 1,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 24,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 0,
-   "likes": 3,
-   "views": 408
+   "likes": 8,
+   "views": 2357
   },
   "video_id": "Z4krj1r0odo"
  },
+ "44": {
+  "latest": {
+   "age_h": 12,
+   "at": "2026-12-06T00:03:49+00:00",
+   "comments": 2,
+   "likes": 9,
+   "views": 1146
+  },
+  "video_id": "rIGkihlB1OU"
+ },
  "5": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 13,
    "averageViewPercentage": 92.08,
    "subscribersGained": 0,
@@ -1291,8 +1336,8 @@
    "views": 1531
   },
   "latest": {
-   "age_h": 454,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 477,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 3,
    "likes": 20,
    "views": 1541
@@ -1301,11 +1346,11 @@
  },
  "6": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 10,
    "averageViewPercentage": 99.74,
    "subscribersGained": 0,
-   "views": 2014
+   "views": 2015
   },
   "day1": {
    "age_h": 39,
@@ -1329,8 +1374,8 @@
    "views": 1988
   },
   "latest": {
-   "age_h": 447,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 470,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 2,
    "likes": 14,
    "views": 2015
@@ -1339,7 +1384,7 @@
  },
  "7": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 16,
    "averageViewPercentage": 81.82,
    "subscribersGained": 0,
@@ -1367,8 +1412,8 @@
    "views": 1518
   },
   "latest": {
-   "age_h": 430,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 453,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 1,
    "likes": 11,
    "views": 1540
@@ -1377,7 +1422,7 @@
  },
  "8": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 17,
    "averageViewPercentage": 89.65,
    "subscribersGained": 0,
@@ -1405,8 +1450,8 @@
    "views": 1562
   },
   "latest": {
-   "age_h": 423,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 446,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 1,
    "likes": 14,
    "views": 1578
@@ -1415,7 +1460,7 @@
  },
  "9": {
   "analytics": {
-   "at": "2026-12-05T00:57:39+00:00",
+   "at": "2026-12-06T00:03:49+00:00",
    "averageViewDuration": 15,
    "averageViewPercentage": 90.03,
    "subscribersGained": 0,
@@ -1443,27 +1488,27 @@
    "views": 1693
   },
   "latest": {
-   "age_h": 406,
-   "at": "2026-12-05T00:57:39+00:00",
+   "age_h": 429,
+   "at": "2026-12-06T00:03:49+00:00",
    "comments": 2,
    "likes": 15,
-   "views": 1705
+   "views": 1706
   },
   "video_id": "_qn2T48a3Ro"
  },
  "_analytics_note": "",
  "_countries": {
   "channel": {
-   "AU": 950,
-   "CA": 1007,
-   "DE": 902,
-   "GB": 1567,
-   "ID": 6553,
-   "IN": 5538,
-   "MY": 1322,
-   "PH": 5518,
-   "US": 35134,
-   "VN": 1134
+   "AU": 978,
+   "CA": 1037,
+   "DE": 971,
+   "GB": 1611,
+   "ID": 6695,
+   "IN": 6080,
+   "MY": 1358,
+   "PH": 5633,
+   "US": 36729,
+   "VN": 1168
   },
   "days": 28,
   "videos": {
@@ -1516,12 +1561,11 @@
     "PL": 25,
     "US": 183
    },
-   "33": {
-    "LT": 85,
-    "PL": 80,
-    "RO": 77,
-    "UA": 100,
-    "US": 114
+   "39": {
+    "GB": 25,
+    "ID": 17,
+    "IN": 453,
+    "US": 35
    }
   }
  },
@@ -1549,10 +1593,10 @@
   },
   "2": {
    "analytics": {
-    "averageViewDuration": 49,
-    "averageViewPercentage": 21.46,
+    "averageViewDuration": 41,
+    "averageViewPercentage": 18.15,
     "subscribersGained": 0,
-    "views": 7
+    "views": 8
    },
    "comments": 0,
    "likes": 0,
@@ -1561,25 +1605,27 @@
     "RELATED_VIDEO": 1,
     "SHORTS_CONTENT_LINKS": 1,
     "SUBSCRIBER": 1,
+    "YT_CHANNEL": 1,
     "YT_OTHER_PAGE": 1
    },
    "title": "True Size Challenge #2: 12 Map Questions — Which Is Bigger? How Many Fit? 🌍",
    "video_id": "CFKHNcEEvws",
-   "views": 8
+   "views": 9
   },
   "3": {
    "analytics": {
-    "averageViewDuration": 89,
-    "averageViewPercentage": 38.39,
+    "averageViewDuration": 80,
+    "averageViewPercentage": 34.71,
     "subscribersGained": 0,
-    "views": 28
+    "views": 31
    },
    "comments": 0,
    "likes": 0,
    "published": "2026-11-28T10:13+00:00",
    "sources": {
     "RELATED_VIDEO": 21,
-    "YT_CHANNEL": 3,
+    "SHORTS_CONTENT_LINKS": 1,
+    "YT_CHANNEL": 5,
     "YT_OTHER_PAGE": 1,
     "YT_SEARCH": 1
    },
@@ -1598,12 +1644,8 @@
   }
  },
  "_quota": {
-  "at": "2026-12-05T00:57:39+00:00",
+  "at": "2026-12-06T00:03:49+00:00",
   "days": {
-   "2026-11-28": {
-    "default": 138,
-    "video_insert": 2
-   },
    "2026-11-29": {
     "default": 149,
     "search_list": 8,
@@ -1626,8 +1668,12 @@
     "video_insert": 2
    },
    "2026-12-04": {
-    "default": 239,
+    "default": 271,
     "video_insert": 3
+   },
+   "2026-12-05": {
+    "default": 105,
+    "video_insert": 1
    }
   },
   "project": "wait-that-big"
@@ -1804,13 +1850,12 @@
   },
   "2026-12-01": {
    "NOTIFICATION": 4,
-   "NO_LINK_OTHER": 1,
-   "PLAYLIST": 1,
-   "SHORTS": 2876,
+   "NO_LINK_OTHER": 2,
+   "SHORTS": 2864,
    "SUBSCRIBER": 1,
-   "YT_CHANNEL": 77,
+   "YT_CHANNEL": 70,
    "YT_OTHER_PAGE": 6,
-   "YT_SEARCH": 93
+   "YT_SEARCH": 97
   },
   "2026-12-02": {
    "EXT_URL": 3,
@@ -1821,6 +1866,17 @@
    "YT_CHANNEL": 24,
    "YT_OTHER_PAGE": 13,
    "YT_SEARCH": 101
+  },
+  "2026-12-03": {
+   "EXT_URL": 1,
+   "NOTIFICATION": 2,
+   "NO_LINK_OTHER": 0,
+   "SHORTS": 3344,
+   "SHORTS_CONTENT_LINKS": 1,
+   "SUBSCRIBER": 4,
+   "YT_CHANNEL": 33,
+   "YT_OTHER_PAGE": 28,
+   "YT_SEARCH": 75
   }
  }
 }
