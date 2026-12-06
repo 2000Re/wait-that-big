@@ -209,6 +209,10 @@ def main():
         if waiting:
             fmt = min(waiting)[1]
             print(f"ルートアートの枠を、待っているリクエストの {fmt} に回します")
+    if fmt == "overlay" and args.format == "auto" and not args.key and R.pick("compare", history)[0]:
+        # 比べっこのリクエストが待っていれば、重ね合わせ(いちばん多い形式)の枠も比べっこに回す(2026-12-06〜)
+        fmt = "compare"
+        print("重ね合わせの枠を、待っている比べっこのリクエストに回します")
     rng = random.Random(f"{now.date()}:{number}")
     tts = M.make_tts(args.tts)
 
