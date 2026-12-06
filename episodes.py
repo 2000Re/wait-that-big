@@ -84,6 +84,10 @@ AREA_NOTES = {"Denmark": "Denmark = mainland Denmark only (not counting Greenlan
 # インド・パキスタン・中国が出る回に注記を出す(どちらが正しいとは言わない)
 KASHMIR_NOTE = "Borders shown as currently administered (Natural Earth); parts of Kashmir are disputed"
 AREA_NOTES.update({n: KASHMIR_NOTE for n in ("India", "Pakistan", "China")})
+# クリミア(2026-12-06〜)。地図(Natural Earth)ではロシアの中に描かれ、面積もロシアに入っているが、国際的にはウクライナの一部とされている
+# (国連総会決議 68/262)。ロシア・ウクライナが出る回に注記を出す
+CRIMEA_NOTE = "Map data (Natural Earth) shows Crimea with Russia; it is internationally recognized as part of Ukraine"
+AREA_NOTES.update({n: CRIMEA_NOTE for n in ("Russia", "Ukraine")})
 AREA_NOTES.update({n: f"{n} = land area only (U.S. Census Bureau), not counting lakes or coastal waters"
                    for n in K.STATES if n not in K.PREFECTURES})
 AREA_NOTES.update({n: "Prefecture areas: Geospatial Information Authority of Japan (July 2026)" for n in K.PREFECTURES})
