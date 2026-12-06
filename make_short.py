@@ -198,6 +198,17 @@ def main():
     number = max([h["number"] for h in history], default=0) + 1
     now = datetime.now(TZ)
     fmt = K.next_format(history) if args.format == "auto" else args.format
+    if fmt == "route" and args.format == "auto" and not args.key:
+        # 2026-12-06〜 まだ出していない視聴者のリクエストがあれば、ルートアートの枠をそのリクエストの形式に回す
+        # (ユーザーの判断: 「ルートアートはあとででも構わない」。比べっこの枠が少なく、リクエストが1か月以上待っていたため)
+        waiting = []
+        for f in ("compare", "fit", "overlay", "shape"):
+            c_r, r_r = R.pick(f, history)
+            if c_r:
+                waiting.append(((not r_r.get("priority"), r_r.get("id", 0)), f))
+        if waiting:
+            fmt = min(waiting)[1]
+            print(f"ルートアートの枠を、待っているリクエストの {fmt} に回します")
     rng = random.Random(f"{now.date()}:{number}")
     tts = M.make_tts(args.tts)
 

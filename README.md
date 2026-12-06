@@ -412,3 +412,9 @@ Shorts のサムネイル(`youtube_upload.SHORTS_THUMBNAIL = True`)もオン。
 (国連総会決議 68/262)ので、ロシア・ウクライナが出る回は、画面の下と説明欄に「Map data (Natural Earth) shows Crimea with Russia;
 it is internationally recognized as part of Ukraine」と出す(カシミールの注記と同じ仕組み)。通常動画のランキングの説明欄にも出す。
 あわせて、すべての Shorts の説明欄に「Just a size comparison: we only compare area, not which country is better or stronger.」を入れている。
+
+## リクエストをルートアートより先に(2026-12-06〜)
+
+まだ出していない視聴者のリクエストがあるときは、ルートアートの枠(4本に1本)をそのリクエストの形式(比べっこ・何個入る？など)に回す
+(`make_short.py`。優先の印 → 番号の小さい順)。ユーザーの判断: 「ルートアートはあとででも構わない」。比べっこの枠が少なく、
+リクエストが1か月以上待つことになっていたため。リクエストがなくなれば、ルートアートに戻る。
