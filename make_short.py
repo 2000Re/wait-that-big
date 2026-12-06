@@ -148,6 +148,9 @@ def description(info, number, fmt=None, requested=False, teaser=None):
         "",
         f"Answer: {info['answer']}",
         "",
+        # 2026-12-06〜 国どうしの比べ方への反発コメントに備えて(画面には出さない)
+        "Just a size comparison: we only compare area, not which country is better or stronger. 🌍",
+        "",
         SPACE_NOTE if fmt == "space" else SPACE_AREA_NOTE if fmt == "space_area" else
         __import__("route_art").NOTE if fmt == "route" else MAP_NOTES[number % len(MAP_NOTES)],
         "",
