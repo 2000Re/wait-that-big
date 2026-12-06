@@ -195,6 +195,7 @@ def build(args, L):
     desc += ["", "How it's measured: the shape's area on the Mercator map at its real place, divided by the same shape's "
              "area on the map after moving it to the equator. Places whose mainland is less than 97% of the whole "
              "(for example the USA with Alaska and Hawaii) are left out. Areas are calculated on the WGS84 ellipsoid.",
+             *[f"Note: {x}." for x in dict.fromkeys(E.AREA_NOTES[n] for _, _, n in items if n in E.AREA_NOTES)],
              "Map data: Natural Earth (public domain).", "", f"Daily true-size Shorts: {L.CHANNEL}", f"Website: {L.SITE}/",
              "", "#maps #geography #truesize #mercator"]
     meta = {

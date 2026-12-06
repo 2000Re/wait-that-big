@@ -405,3 +405,10 @@ Kashmir are disputed」と出す(どちらが正しいとは言わない)。注�
 
 ユーザーの依頼。結果は 12/19 の確認で、オンにした日(12/5)の前後で比べる(どれが効いたかは切り分けにくい前提)。
 Shorts のサムネイル(`youtube_upload.SHORTS_THUMBNAIL = True`)もオン。
+
+## クリミアの注記(2026-12-06〜、`episodes.CRIMEA_NOTE`)
+
+地図(Natural Earth)ではクリミアがロシアの中に描かれ、面積もロシアに入っている。クリミアは国際的にはウクライナの一部とされている
+(国連総会決議 68/262)ので、ロシア・ウクライナが出る回は、画面の下と説明欄に「Map data (Natural Earth) shows Crimea with Russia;
+it is internationally recognized as part of Ukraine」と出す(カシミールの注記と同じ仕組み)。通常動画のランキングの説明欄にも出す。
+あわせて、すべての Shorts の説明欄に「Just a size comparison: we only compare area, not which country is better or stronger.」を入れている。
