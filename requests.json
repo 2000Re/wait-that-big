@@ -195,5 +195,35 @@
     "format": "compare",
     "note": "12/4 のコメント(飾り文字で「Chad vs Romania」。チャドはルーマニアの約5.4倍)",
     "added": "2026-12-04"
+  },
+  {
+    "id": 18,
+    "countries": [
+      "Argentina",
+      "India"
+    ],
+    "format": "compare",
+    "note": "#45 のコメント",
+    "added": "2026-12-06"
+  },
+  {
+    "id": 19,
+    "countries": [
+      "Brazil",
+      "Australia"
+    ],
+    "format": "compare",
+    "note": "#45 のコメント",
+    "added": "2026-12-06"
+  },
+  {
+    "id": 20,
+    "countries": [
+      "Japan",
+      "United Kingdom"
+    ],
+    "format": "compare",
+    "note": "#46 のコメント(「On uk」=日本をイギリスに重ねて。日本はイギリスの約1.5倍)",
+    "added": "2026-12-06"
   }
 ]
