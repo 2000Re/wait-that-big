@@ -815,5 +815,25 @@
     "video_id": "SbFi4q-0shE",
     "privacy": "public",
     "uploaded_at": "2026-12-06T00:16:18+00:00"
+  },
+  {
+    "number": 46,
+    "key": "overlay:Japan|Africa",
+    "format": "overlay",
+    "category": "japan",
+    "countries": [
+      "Japan",
+      "Dem. Rep. Congo",
+      "Angola"
+    ],
+    "date": "2026-12-07",
+    "title": "[46] Japan moved to Africa at its true size 🌍",
+    "title_style": "overlay_true_size",
+    "ending": "short_tail",
+    "teaser": null,
+    "answer": "It would stretch from DR Congo to Angola — about 2,000 km.",
+    "video_id": "6tg-eCE7-yw",
+    "privacy": "public",
+    "uploaded_at": "2026-12-06T18:15:26+00:00"
   }
 ]
