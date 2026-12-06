@@ -809,5 +809,24 @@
    "642,000 km² ÷ 146,000 km² ≈ 4"
   ],
   "image": "img/44-how-many-michigans-fit-inside-afghanistan.jpg"
+ },
+ {
+  "number": 45,
+  "slug": "45-kazakhstan-or-india-which-is-bigger",
+  "format": "compare",
+  "video_id": "SbFi4q-0shE",
+  "uploaded_at": "2026-12-06T00:16:18+00:00",
+  "question": "Kazakhstan or India: which is bigger?",
+  "choices": [
+   "Kazakhstan",
+   "India"
+  ],
+  "answer": 1,
+  "result": "India is about 1.2× bigger!",
+  "details": [
+   "India: 3.15 million km²",
+   "Kazakhstan: 2.72 million km²"
+  ],
+  "image": "img/45-kazakhstan-or-india-which-is-bigger.jpg"
  }
 ]
