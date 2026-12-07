@@ -864,5 +864,24 @@
    "16.97 million km² ÷ 592,000 km² ≈ 29"
   ],
   "image": "img/47-how-many-kenyas-fit-inside-russia.jpg"
+ },
+ {
+  "number": 48,
+  "slug": "48-romania-or-chad-which-is-bigger",
+  "format": "compare",
+  "video_id": "e0-VSIAJVBc",
+  "uploaded_at": "2026-12-07T18:16:22+00:00",
+  "question": "Romania or Chad: which is bigger?",
+  "choices": [
+   "Romania",
+   "Chad"
+  ],
+  "answer": 1,
+  "result": "Chad is about 5× bigger!",
+  "details": [
+   "Chad: 1.27 million km²",
+   "Romania: 236,000 km²"
+  ],
+  "image": "img/48-romania-or-chad-which-is-bigger.jpg"
  }
 ]

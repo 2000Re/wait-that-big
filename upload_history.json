@@ -854,5 +854,24 @@
     "video_id": "rPlzBkmhGNw",
     "privacy": "public",
     "uploaded_at": "2026-12-07T00:17:23+00:00"
+  },
+  {
+    "number": 48,
+    "key": "compare:Romania|Chad",
+    "format": "compare",
+    "category": null,
+    "countries": [
+      "Romania",
+      "Chad"
+    ],
+    "date": "2026-12-08",
+    "title": "[48] Viewer request: Romania vs Chad: which is actually bigger? 🌍",
+    "title_style": "compare_actually",
+    "ending": "short_tail",
+    "teaser": null,
+    "answer": "Chad is about 5× bigger (1.27 million km² vs 236,000 km²).",
+    "video_id": "e0-VSIAJVBc",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T18:16:22+00:00"
   }
 ]
