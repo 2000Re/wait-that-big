@@ -843,5 +843,26 @@
    "About 2,000 km from end to end"
   ],
   "image": "img/46-what-if-japan-were-in-africa.jpg"
+ },
+ {
+  "number": 47,
+  "slug": "47-how-many-kenyas-fit-inside-russia",
+  "format": "fit",
+  "video_id": "rPlzBkmhGNw",
+  "uploaded_at": "2026-12-07T00:17:23+00:00",
+  "question": "How many Kenyas fit inside Russia?",
+  "choices": [
+   "29",
+   "49",
+   "81"
+  ],
+  "answer": 0,
+  "result": "About 29 Kenyas!",
+  "details": [
+   "Russia: 16.97 million km²",
+   "Kenya: 592,000 km²",
+   "16.97 million km² ÷ 592,000 km² ≈ 29"
+  ],
+  "image": "img/47-how-many-kenyas-fit-inside-russia.jpg"
  }
 ]
