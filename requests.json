@@ -229,5 +229,15 @@
     "format": "compare",
     "note": "#46 のコメント(「On uk」=日本をイギリスに重ねて。日本はイギリスの約1.5倍)",
     "added": "2026-12-06"
+  },
+  {
+    "id": 21,
+    "countries": [
+      "Africa",
+      "Greenland"
+    ],
+    "format": "fit",
+    "note": "#47 のコメント(「How many greenlands fit Africa」。地図では同じくらいに見えるが、実際は約14個)",
+    "added": "2026-12-08"
   }
 ]

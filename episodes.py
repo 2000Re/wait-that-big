@@ -88,6 +88,14 @@ AREA_NOTES.update({n: KASHMIR_NOTE for n in ("India", "Pakistan", "China")})
 # (国連総会決議 68/262)。ロシア・ウクライナが出る回に注記を出す
 CRIMEA_NOTE = "Map data (Natural Earth) shows Crimea with Russia; it is internationally recognized as part of Ukraine"
 AREA_NOTES.update({n: CRIMEA_NOTE for n in ("Russia", "Ukraine")})
+# イレミ三角地帯(2026-12-08〜)。地図(Natural Earth)はケニアに含めていて、ケニアの面積が公式の 580,367 km² より約2%大きく出る
+# (#47 に「ケニアの面積を計算して」というコメント)。ケニア・南スーダンが出る回に注記を出す(どちらが正しいとは言わない)
+ILEMI_NOTE = ("Map data (Natural Earth) includes the Ilemi Triangle, an area disputed between Kenya and South Sudan, "
+              "in Kenya")
+AREA_NOTES.update({n: ILEMI_NOTE for n in ("Kenya", "S. Sudan")})
+# 大陸(2026-12-08〜)。面積は地図データの国・地域の合計
+AREA_NOTES.update({n: f"{n} = all {n}n countries and territories in the map data (Natural Earth), including islands"
+                   for n in K.CONTINENTS})
 AREA_NOTES.update({n: f"{n} = land area only (U.S. Census Bureau), not counting lakes or coastal waters"
                    for n in K.STATES if n not in K.PREFECTURES})
 AREA_NOTES.update({n: "Prefecture areas: Geospatial Information Authority of Japan (July 2026)" for n in K.PREFECTURES})
