@@ -21,6 +21,9 @@ NAMES = {f["properties"]["NAME"] for f in FEATS}
 STATE_FEATS = json.loads((DATA.parent / "states.geojson").read_text())["features"]
 # 日本の都道府県(2026-12-05〜、tools/prepare_prefectures.py)。州と同じ扱い。面積は国土地理院の面積(LAND_KM2)
 STATE_FEATS += json.loads((DATA.parent / "prefectures.geojson").read_text())["features"]
+# 大陸(2026-12-08〜、tools/prepare_continents.py。今はアフリカだけ)。州と同じ扱いで、視聴者のリクエストのときだけ出す。
+# 面積は、その大陸の国・地域の面積の合計(LAND_KM2)
+STATE_FEATS += json.loads((DATA.parent / "continents.geojson").read_text())["features"]
 STATE_NAMES = {f["properties"]["NAME"] for f in STATE_FEATS}
 MAIN_BODY_GAP_KM = 500    # 本体の島からこれ以内の島を、同じ「本体」とみなす(遠くの海外領土を除くため)
 

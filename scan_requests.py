@@ -92,7 +92,7 @@ def report(found, now):
     ]
     rows = sorted(found.items(), key=lambda kv: (-kv[1]["count"], kv[0]))
     for names, v in rows:
-        fmts = ", ".join(R.formats_for(list(names), used)) if all(n in K.C or n in K.STATES for n in names) else ""   # アメリカの州はリクエストのときだけ出せる
+        fmts = ", ".join(R.formats_for(list(names), used)) if all(n in K.C or n in K.STATES or n in K.CONTINENTS for n in names) else ""   # アメリカの州・大陸はリクエストのときだけ出せる
         nums = ", ".join(f"#{n}" for n in sorted(v["numbers"]))
         lines.append(f"| {' + '.join(names)} | {v['count']} | {nums} | {fmts} | {'済み' if names in asked else ''} |")
     if not rows:

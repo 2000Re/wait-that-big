@@ -45,7 +45,7 @@ def aliases():
     out = {}
     for n in geo.NAMES:
         out[n.lower()] = n
-    for n, (short, spoken, plural) in {**K.STATES, **K.C}.items():
+    for n, (short, spoken, plural) in {**K.CONTINENTS, **K.STATES, **K.C}.items():    # 大陸は 2026-12-08〜(アフリカだけ)
         for s in (n, short, spoken, spoken.replace("the ", ""), plural):      # 「Michigans to Afghanistan」の複数形も
             if not s:
                 continue

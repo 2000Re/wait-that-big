@@ -148,7 +148,9 @@ REGIONS = [
 
 # アメリカの州(2026-12-02〜)。ふだんの候補(*_candidates)には入れず、視聴者のリクエストのときだけ出す
 # (viewer_requests.candidates の「2か国で作る」道)。面積は国勢調査局の陸地の面積(geo.area_km2)
-STATES = {n: (n, n, n + "s") for n in sorted(geo.STATE_NAMES - set(geo.NAMES))}
+STATES = {f["properties"]["NAME"]: (f["properties"]["NAME"],) * 2 + (f["properties"]["NAME"] + "s",)
+          for f in sorted(geo.STATE_FEATS, key=lambda f: f["properties"]["NAME"])
+          if f["properties"].get("KIND") != "continent" and f["properties"]["NAME"] not in geo.NAMES}
 # 日本の都道府県は「Osaka Prefecture」のように読む(東京は Tokyo)
 PREFECTURES = {f["properties"]["NAME"] for f in geo.STATE_FEATS if f["properties"].get("KIND") == "prefecture"}
 for _n in PREFECTURES:
@@ -158,6 +160,12 @@ for _n in PREFECTURES:
 STATES_IN_POOL = True
 
 
+# 大陸(2026-12-08〜。今はアフリカだけ)。ふだんの出題には入れず、視聴者のリクエストのときだけ出す
+# (「How many Greenlands fit Africa?」のコメント)。複数形は使わない(「何個入る？」の大きい側だけ)
+CONTINENTS = {f["properties"]["NAME"]: (f["properties"]["NAME"], f["properties"]["NAME"], None)
+              for f in geo.STATE_FEATS if f["properties"].get("KIND") == "continent"}
+
+
 def pool():
     """ふだんの出題に使う国(と、STATES_IN_POOL なら州・都道府県)。"""
     return list(C) + (list(STATES) if STATES_IN_POOL else [])
@@ -165,7 +173,7 @@ def pool():
 
 def info(n):
     """(画面の短い名前, 読み上げの名前, 複数形)。国(C)か州(STATES)。"""
-    return C.get(n) or STATES[n]
+    return C.get(n) or STATES.get(n) or CONTINENTS[n]
 
 
 def short(n):
@@ -181,7 +189,7 @@ def cap(s):
 
 
 def _ok_size(n):
-    return (n in C or n in STATES) and geo.body_share(n) >= BODY_SHARE_MIN
+    return (n in C or n in STATES or n in CONTINENTS) and geo.body_share(n) >= BODY_SHARE_MIN
 
 
 def lat_of(n):
