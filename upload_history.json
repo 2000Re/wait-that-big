@@ -873,5 +873,23 @@
     "video_id": "e0-VSIAJVBc",
     "privacy": "public",
     "uploaded_at": "2026-12-07T18:16:22+00:00"
+  },
+  {
+    "number": 49,
+    "key": "shape:Germany",
+    "format": "shape",
+    "category": null,
+    "countries": [
+      "Germany"
+    ],
+    "date": "2026-12-08",
+    "title": "[49] Which country in Europe has this shape? 🌍",
+    "title_style": "shape_continent",
+    "ending": "short_tail",
+    "teaser": null,
+    "answer": "Germany. It's about 357,000 km², about the same size as Japan (370,000 km²).",
+    "video_id": "aT9FXaaRezI",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T00:15:25+00:00"
   }
 ]

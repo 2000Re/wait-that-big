@@ -883,5 +883,25 @@
    "Romania: 236,000 km²"
   ],
   "image": "img/48-romania-or-chad-which-is-bigger.jpg"
+ },
+ {
+  "number": 49,
+  "slug": "49-which-country-is-this",
+  "format": "shape",
+  "video_id": "aT9FXaaRezI",
+  "uploaded_at": "2026-12-08T00:15:25+00:00",
+  "question": "Which country is this?",
+  "choices": [
+   "Germany",
+   "Belarus",
+   "UK"
+  ],
+  "answer": 0,
+  "result": "It's Germany!",
+  "details": [
+   "Germany: 357,000 km²",
+   "About the same size as Japan (370,000 km²)"
+  ],
+  "image": "img/49-which-country-is-this.jpg"
  }
 ]
