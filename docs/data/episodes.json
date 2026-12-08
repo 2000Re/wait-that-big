@@ -903,5 +903,24 @@
    "About the same size as Japan (370,000 km²)"
   ],
   "image": "img/49-which-country-is-this.jpg"
+ },
+ {
+  "number": 50,
+  "slug": "50-argentina-or-india-which-is-bigger",
+  "format": "compare",
+  "video_id": "aPoIqJvjEK8",
+  "uploaded_at": "2026-12-08T18:16:32+00:00",
+  "question": "Argentina or India: which is bigger?",
+  "choices": [
+   "Argentina",
+   "India"
+  ],
+  "answer": 1,
+  "result": "India is about 1.1× bigger!",
+  "details": [
+   "India: 3.15 million km²",
+   "Argentina: 2.78 million km²"
+  ],
+  "image": "img/50-argentina-or-india-which-is-bigger.jpg"
  }
 ]
