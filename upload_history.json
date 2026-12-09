@@ -910,5 +910,24 @@
     "video_id": "aPoIqJvjEK8",
     "privacy": "public",
     "uploaded_at": "2026-12-08T18:16:32+00:00"
+  },
+  {
+    "number": 51,
+    "key": "compare:Australia|Brazil",
+    "format": "compare",
+    "category": null,
+    "countries": [
+      "Australia",
+      "Brazil"
+    ],
+    "date": "2026-12-09",
+    "title": "[51] Viewer request: Australia or Brazil? Your map might be lying 🌍",
+    "title_style": "compare_lying",
+    "ending": "short_tail",
+    "teaser": null,
+    "answer": "Brazil is about 1.1× bigger (8.47 million km² vs 7.69 million km²).",
+    "video_id": "iHonopG3zlM",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T00:16:26+00:00"
   }
 ]

@@ -922,5 +922,24 @@
    "Argentina: 2.78 million km²"
   ],
   "image": "img/50-argentina-or-india-which-is-bigger.jpg"
+ },
+ {
+  "number": 51,
+  "slug": "51-australia-or-brazil-which-is-bigger",
+  "format": "compare",
+  "video_id": "iHonopG3zlM",
+  "uploaded_at": "2026-12-09T00:16:26+00:00",
+  "question": "Australia or Brazil: which is bigger?",
+  "choices": [
+   "Australia",
+   "Brazil"
+  ],
+  "answer": 1,
+  "result": "Brazil is about 1.1× bigger!",
+  "details": [
+   "Brazil: 8.47 million km²",
+   "Australia: 7.69 million km²"
+  ],
+  "image": "img/51-australia-or-brazil-which-is-bigger.jpg"
  }
 ]
