@@ -941,5 +941,24 @@
    "Australia: 7.69 million km²"
   ],
   "image": "img/51-australia-or-brazil-which-is-bigger.jpg"
+ },
+ {
+  "number": 52,
+  "slug": "52-uk-or-japan-which-is-bigger",
+  "format": "compare",
+  "video_id": "NZRpvH3vRAo",
+  "uploaded_at": "2026-12-09T18:16:09+00:00",
+  "question": "UK or Japan: which is bigger?",
+  "choices": [
+   "UK",
+   "Japan"
+  ],
+  "answer": 1,
+  "result": "Japan is about 1.5× bigger!",
+  "details": [
+   "Japan: 370,000 km²",
+   "UK: 241,000 km²"
+  ],
+  "image": "img/52-uk-or-japan-which-is-bigger.jpg"
  }
 ]
