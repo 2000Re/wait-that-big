@@ -968,5 +968,24 @@
     "video_id": "TmS7HgJwM6E",
     "privacy": "public",
     "uploaded_at": "2026-12-10T00:15:29+00:00"
+  },
+  {
+    "number": 54,
+    "key": "fit:Africa|Greenland",
+    "format": "fit",
+    "category": null,
+    "countries": [
+      "Africa",
+      "Greenland"
+    ],
+    "date": "2026-12-11",
+    "title": "[54] Viewer request: Africa vs Greenland: how many fit inside? 🌍",
+    "title_style": "fit_vs",
+    "ending": "short_tail",
+    "teaser": null,
+    "answer": "About 14 (by area: Africa 29.92 million km² ÷ Greenland 2.17 million km²).",
+    "video_id": "3yXd4FEuWz0",
+    "privacy": "public",
+    "uploaded_at": "2026-12-10T18:16:56+00:00"
   }
 ]

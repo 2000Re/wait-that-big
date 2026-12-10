@@ -975,5 +975,26 @@
    "About 4,300 km from end to end"
   ],
   "image": "img/53-what-if-chile-were-in-the-middle-east.jpg"
+ },
+ {
+  "number": 54,
+  "slug": "54-how-many-greenlands-fit-inside-africa",
+  "format": "fit",
+  "video_id": "3yXd4FEuWz0",
+  "uploaded_at": "2026-12-10T18:16:56+00:00",
+  "question": "How many Greenlands fit inside Africa?",
+  "choices": [
+   "8",
+   "14",
+   "22"
+  ],
+  "answer": 1,
+  "result": "About 14 Greenlands!",
+  "details": [
+   "Africa: 29.92 million km²",
+   "Greenland: 2.17 million km²",
+   "29.92 million km² ÷ 2.17 million km² ≈ 14"
+  ],
+  "image": "img/54-how-many-greenlands-fit-inside-africa.jpg"
  }
 ]
