@@ -960,5 +960,20 @@
    "UK: 241,000 km²"
   ],
   "image": "img/52-uk-or-japan-which-is-bigger.jpg"
+ },
+ {
+  "number": 53,
+  "slug": "53-what-if-chile-were-in-the-middle-east",
+  "format": "overlay",
+  "video_id": "TmS7HgJwM6E",
+  "uploaded_at": "2026-12-10T00:15:29+00:00",
+  "question": "What if Chile were in the Middle East?",
+  "choices": [],
+  "answer": null,
+  "result": "Chile would stretch from Russia to Ethiopia.",
+  "details": [
+   "About 4,300 km from end to end"
+  ],
+  "image": "img/53-what-if-chile-were-in-the-middle-east.jpg"
  }
 ]
