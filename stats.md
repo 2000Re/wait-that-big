@@ -1,89 +1,92 @@
 # 再生数のまとめ
 
-`stats.py` が毎日作り直す(最終更新 2026-12-10 16:38 JST)。比べるのは投稿から約3日目の再生数(古い動画ほど多くなるのをそろえるため)。「最新の平均」は投稿からの日数がそろっていないので参考。
+`stats.py` が毎日作り直す(最終更新 2026-12-11 18:14 JST)。比べるのは投稿から約3日目の再生数(古い動画ほど多くなるのをそろえるため)。「最新の平均」は投稿からの日数がそろっていないので参考。
 
 ## 全体
 
 | 値 | 3日目の本数 | 平均 | 中央値 | 最新の本数 | 最新の平均(参考) | 平均視聴割合(%) |
 |---|---:|---:|---:|---:|---:|---:|
-| すべて | 47 | 2007 | 1800 | 53 | 1939 | 94 |
+| すべて | 49 | 1977 | 1781 | 55 | 1901 | 94 |
 
 ## title_style
 
 | 値 | 3日目の本数 | 平均 | 中央値 | 最新の本数 | 最新の平均(参考) | 平均視聴割合(%) |
 |---|---:|---:|---:|---:|---:|---:|
-| overlay_really | 2 | 3382 | 3382 | 3 | 2750 | 101 |
-| compare_really | 1 | 3108 | 3108 | 1 | 3120 | 84 |
-| compare_guess | 1 | 3099 | 3099 | 2 | 1640 | 89 |
-| compare_surprise | 1 | 2689 | 2689 | 1 | 2722 | 89 |
+| overlay_really | 2 | 3382 | 3382 | 3 | 2759 | 101 |
+| compare_really | 1 | 3108 | 3108 | 1 | 3120 | 85 |
+| compare_guess | 1 | 3099 | 3099 | 2 | 1724 | 91 |
+| compare_surprise | 1 | 2689 | 2689 | 1 | 2725 | 89 |
 | fit_can_you | 2 | 2542 | 2542 | 2 | 2598 | 91 |
 | fit_fill | 2 | 2306 | 2306 | 2 | 2398 | 99 |
 | overlay_surprise | 2 | 2228 | 2228 | 2 | 2259 | 99 |
-| overlay_drop | 3 | 2203 | 1952 | 3 | 2256 | 98 |
-| shape_continent | 1 | 2107 | 2107 | 2 | 1640 | 141 |
-| overlay_classic | 2 | 2098 | 2098 | 2 | 2121 | 103 |
+| overlay_drop | 3 | 2203 | 1952 | 3 | 2257 | 98 |
+| overlay_classic | 2 | 2098 | 2098 | 2 | 2122 | 103 |
 | shape_outline | 1 | 2087 | 2087 | 1 | 2112 | 85 |
-| overlay_true_size | 3 | 2066 | 1887 | 3 | 2138 | 109 |
-| shape_shape_only | 1 | 2065 | 2065 | 1 | 2074 | 95 |
+| overlay_true_size | 3 | 2066 | 1887 | 3 | 2141 | 109 |
+| shape_shape_only | 1 | 2065 | 2065 | 1 | 2074 | 94 |
 | (なし) | 4 | 2041 | 1903 | 4 | 2088 | 93 |
-| overlay_on_top | 2 | 1902 | 1902 | 2 | 1928 | 102 |
-| compare_lying | 1 | 1897 | 1897 | 2 | 1576 | 84 |
+| overlay_on_top | 2 | 1902 | 1902 | 2 | 1928 | 101 |
+| compare_lying | 1 | 1897 | 1897 | 2 | 1608 | 88 |
 | fit_true_size | 2 | 1800 | 1800 | 2 | 1820 | 76 |
 | shape_area | 1 | 1781 | 1781 | 1 | 1796 | 96 |
 | shape_classic | 1 | 1667 | 1667 | 1 | 1731 | 84 |
-| fit_classic | 2 | 1658 | 1658 | 2 | 1684 | 86 |
+| fit_classic | 2 | 1658 | 1658 | 2 | 1686 | 85 |
+| shape_continent | 2 | 1627 | 1627 | 2 | 1646 | 141 |
 | space_really | 1 | 1564 | 1564 | 1 | 1601 | 80 |
-| compare_actually | 1 | 1533 | 1533 | 2 | 1489 | 93 |
-| compare_true_size | 1 | 1518 | 1518 | 2 | 1330 | 105 |
+| compare_true_size | 1 | 1518 | 1518 | 2 | 1344 | 105 |
 | space_classic | 1 | 1494 | 1494 | 1 | 1545 | 82 |
-| fit_vs | 2 | 1474 | 1474 | 2 | 1603 | 83 |
-| fit_guess | 3 | 1437 | 1495 | 3 | 1463 | 98 |
+| fit_vs | 2 | 1474 | 1474 | 3 | 1416 | 83 |
+| compare_actually | 2 | 1470 | 1470 | 2 | 1494 | 92 |
+| fit_guess | 3 | 1437 | 1495 | 3 | 1466 | 98 |
 | space_area_really | 1 | 1260 | 1260 | 1 | 1285 | 67 |
 | compare_classic | 1 | 1258 | 1258 | 1 | 1274 | 88 |
-| space_area_classic | 1 | 1132 | 1132 | 1 | 1155 | 64 |
+| space_area_classic | 1 | 1132 | 1132 | 1 | 1155 | 63 |
+| route_which | 0 |  |  | 1 | 439 |  |
 
 ## format
 
 | 値 | 3日目の本数 | 平均 | 中央値 | 最新の本数 | 最新の平均(参考) | 平均視聴割合(%) |
 |---|---:|---:|---:|---:|---:|---:|
-| overlay | 15 | 2293 | 2010 | 16 | 2278 | 102 |
-| compare | 9 | 1995 | 1533 | 13 | 1702 | 90 |
-| shape | 5 | 1941 | 2065 | 6 | 1832 | 107 |
-| fit | 14 | 1915 | 1635 | 14 | 1971 | 90 |
+| overlay | 15 | 2293 | 2010 | 16 | 2280 | 102 |
+| compare | 10 | 1936 | 1526 | 13 | 1723 | 91 |
+| fit | 14 | 1915 | 1635 | 15 | 1910 | 90 |
+| shape | 6 | 1809 | 1923 | 6 | 1834 | 107 |
 | space | 2 | 1529 | 1529 | 2 | 1573 | 81 |
 | space_area | 2 | 1196 | 1196 | 2 | 1220 | 65 |
+| route | 0 |  |  | 1 | 439 |  |
 
 ## category
 
 | 値 | 3日目の本数 | 平均 | 中央値 | 最新の本数 | 最新の平均(参考) | 平均視聴割合(%) |
 |---|---:|---:|---:|---:|---:|---:|
-| None | 42 | 2066 | 1892 | 47 | 2000 | 94 |
-| japan | 5 | 1513 | 1437 | 6 | 1457 | 95 |
+| None | 44 | 2030 | 1844 | 49 | 1955 | 94 |
+| japan | 5 | 1513 | 1437 | 6 | 1463 | 95 |
 
 ## ending
 
 | 値 | 3日目の本数 | 平均 | 中央値 | 最新の本数 | 最新の平均(参考) | 平均視聴割合(%) |
 |---|---:|---:|---:|---:|---:|---:|
 | (なし) | 14 | 2022 | 1657 | 14 | 2083 | 91 |
-| short_tail | 33 | 2000 | 1887 | 39 | 1887 | 96 |
+| short_tail | 35 | 1959 | 1800 | 41 | 1839 | 96 |
 
 ## 投稿の時間帯
 
 | 値 | 3日目の本数 | 平均 | 中央値 | 最新の本数 | 最新の平均(参考) | 平均視聴割合(%) |
 |---|---:|---:|---:|---:|---:|---:|
-| 09時台 | 17 | 2315 | 2010 | 20 | 2182 | 97 |
+| 09時台 | 18 | 2250 | 1954 | 21 | 2104 | 96 |
 | 10時台 | 1 | 2107 | 2107 | 1 | 2144 | 192 |
 | 19時台 | 6 | 2102 | 1810 | 6 | 2176 | 94 |
-| 12時台 | 9 | 2020 | 1647 | 9 | 2076 | 90 |
+| 12時台 | 9 | 2020 | 1647 | 9 | 2077 | 90 |
 | 21時台 | 12 | 1619 | 1530 | 12 | 1657 | 88 |
 | 16時台 | 1 | 1413 | 1413 | 1 | 1463 | 89 |
-| 03時台 | 1 | 1237 | 1237 | 4 | 972 | 94 |
+| 03時台 | 2 | 1322 | 1322 | 5 | 1029 | 93 |
 
 ## 日別の再生と流入元(直近28日、YouTube Analytics。2〜3日遅れ)
 
 | 日付 | 再生(全体) | ショート フィード | 割合 |
 |---|---:|---:|---:|
-| 2026-12-07 | 2817 | 2521 | 89% |
+| 2026-12-08 | 1700 | 1529 | 90% |
+| 2026-12-07 | 2805 | 2505 | 89% |
 | 2026-12-06 | 5015 | 4560 | 91% |
 | 2026-12-05 | 4154 | 3814 | 92% |
 | 2026-12-04 | 4109 | 3922 | 95% |
@@ -115,7 +118,7 @@
 
 | # | 公開(JST) | 再生 | 平均視聴割合 | 平均視聴時間 | 登録者+ | 流入元(上位3) |
 |---:|---|---:|---:|---:|---:|---|
-| [4](https://youtu.be/sW1f-s7WiHE) | 12-06 09:44 | 233 | 28% | 1:05 | 0 | 登録者 52%, 関連動画 46%, 直接・不明 1% |
+| [4](https://youtu.be/sW1f-s7WiHE) | 12-06 09:44 | 233 | 27% | 1:04 | 0 | 登録者 55%, 関連動画 44%, 直接・不明 1% |
 | [3](https://youtu.be/HpG2pGpfKXk) | 11-28 19:13 | 33 | 34% | 1:18 | 0 | 関連動画 68%, チャンネルページ 19%, その他の YouTube 6% |
 | [2](https://youtu.be/CFKHNcEEvws) | 11-22 02:39 | 10 | 19% | 0:44 | 0 | チャンネルページ 43%, 登録者 14%, 関連動画 14% |
 | [1](https://youtu.be/X6LBf-SoKHU) | 11-20 19:01 | 23 | 30% | 1:08 | 0 | 登録者 39%, 関連動画 26%, 外部 17% |
@@ -124,16 +127,16 @@
 
 | 国 | 再生 | 上位の中の割合 |
 |---|---:|---:|
-| アメリカ (US) | 42939 | 59% |
-| インド (IN) | 8307 | 11% |
-| インドネシア (ID) | 7199 | 10% |
-| フィリピン (PH) | 6186 | 8% |
+| アメリカ (US) | 43933 | 59% |
+| インド (IN) | 8410 | 11% |
+| インドネシア (ID) | 7237 | 10% |
+| フィリピン (PH) | 6247 | 8% |
 | イギリス (GB) | 1999 | 3% |
-| マレーシア (MY) | 1511 | 2% |
-| ドイツ (DE) | 1300 | 2% |
-| カナダ (CA) | 1283 | 2% |
+| マレーシア (MY) | 1533 | 2% |
+| ドイツ (DE) | 1328 | 2% |
+| カナダ (CA) | 1320 | 2% |
 | ベトナム (VN) | 1243 | 2% |
-| オーストラリア (AU) | 1076 | 1% |
+| オーストラリア (AU) | 1098 | 1% |
 
 ## 再生の多い動画の国(上位5か国、投稿からの全期間)
 
@@ -154,50 +157,52 @@ YouTube Data API の1日の枠は、太平洋時間の0時(日本時間の17時�
 
 | 日付 | default | video_insert | 合計 |
 |---|---:|---:|---:|
+| 2026-12-10 | 342 | 2 | 344 |
 | 2026-12-09 | 210 | 2 | 212 |
 | 2026-12-08 | 273 | 2 | 275 |
 | 2026-12-07 | 212 | 2 | 214 |
 | 2026-12-06 | 242 | 2 | 244 |
 | 2026-12-05 | 242 | 2 | 244 |
 | 2026-12-04 | 271 | 3 | 274 |
-| 2026-12-03 | 138 | 2 | 140 |
 
 ## 動画ごと(新しい順)
 
 | # | 答え | 投稿(JST) | 1日目 | 3日目 | 7日目 | 最新 | 高評価 | コメント | 平均視聴割合 | 登録者+ |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| [53](https://youtube.com/shorts/TmS7HgJwM6E) | It would stretch from Russia to Ethiopia — about 4,300 km. | 12-10 09:15 |  |  |  | 1324 | 8 | 1 |  |  |
-| [52](https://youtube.com/shorts/NZRpvH3vRAo) | Japan is about 1.5× bigger (370,000 km² vs 241,000 km²). | 12-10 03:16 |  |  |  | 1116 | 9 | 1 |  |  |
-| [51](https://youtube.com/shorts/iHonopG3zlM) | Brazil is about 1.1× bigger (8.47 million km² vs 7.69 million km²). | 12-09 09:16 | 1215 |  |  | 1215 | 4 | 1 |  |  |
-| [50](https://youtube.com/shorts/aPoIqJvjEK8) | India is about 1.1× bigger (3.15 million km² vs 2.78 million km²). | 12-09 03:16 | 140 |  |  | 140 | 2 | 0 |  |  |
-| [49](https://youtube.com/shorts/aT9FXaaRezI) | Germany. It's about 357,000 km², about the same size as Japan (370,000 km²). | 12-08 09:15 | 1094 |  |  | 1135 | 4 | 0 | 90% | 1 |
-| [48](https://youtube.com/shorts/e0-VSIAJVBc) | Chad is about 5× bigger (1.27 million km² vs 236,000 km²). | 12-08 03:16 | 1349 |  |  | 1397 | 14 | 0 | 96% | 1 |
-| [47](https://youtube.com/shorts/rPlzBkmhGNw) | About 29 (by area: Russia 16.97 million km² ÷ Kenya 592,000 km²). | 12-07 09:17 | 1152 | 1194 |  | 1194 | 3 | 5 | 83% | 0 |
-| [46](https://youtube.com/shorts/6tg-eCE7-yw) | It would stretch from DR Congo to Angola — about 2,000 km. | 12-07 03:15 | 1202 | 1237 |  | 1237 | 6 | 1 | 92% | 1 |
-| [45](https://youtube.com/shorts/SbFi4q-0shE) | India is about 1.2× bigger (3.15 million km² vs 2.72 million km²). | 12-06 09:16 | 3059 | 3108 |  | 3120 | 12 | 3 | 84% | 1 |
+| [55](https://youtube.com/shorts/ML3QGwAIVQk) | Thailand. The route is 43.5 km of real streets in Chicago, about 4 hours by bike. | 12-11 09:17 |  |  |  | 439 | 2 | 0 |  |  |
+| [54](https://youtube.com/shorts/3yXd4FEuWz0) | About 14 (by area: Africa 29.92 million km² ÷ Greenland 2.17 million km²). | 12-11 03:16 |  |  |  | 1041 | 4 | 1 |  |  |
+| [53](https://youtube.com/shorts/TmS7HgJwM6E) | It would stretch from Russia to Ethiopia — about 4,300 km. | 12-10 09:15 | 1349 |  |  | 1349 | 8 | 1 |  |  |
+| [52](https://youtube.com/shorts/NZRpvH3vRAo) | Japan is about 1.5× bigger (370,000 km² vs 241,000 km²). | 12-10 03:16 | 1146 |  |  | 1146 | 10 | 1 |  |  |
+| [51](https://youtube.com/shorts/iHonopG3zlM) | Brazil is about 1.1× bigger (8.47 million km² vs 7.69 million km²). | 12-09 09:16 | 1215 |  |  | 1277 | 4 | 1 | 91% | 3 |
+| [50](https://youtube.com/shorts/aPoIqJvjEK8) | India is about 1.1× bigger (3.15 million km² vs 2.78 million km²). | 12-09 03:16 | 140 |  |  | 307 | 3 | 0 | 92% | 0 |
+| [49](https://youtube.com/shorts/aT9FXaaRezI) | Germany. It's about 357,000 km², about the same size as Japan (370,000 km²). | 12-08 09:15 | 1094 | 1147 |  | 1147 | 4 | 0 | 90% | 1 |
+| [48](https://youtube.com/shorts/e0-VSIAJVBc) | Chad is about 5× bigger (1.27 million km² vs 236,000 km²). | 12-08 03:16 | 1349 | 1408 |  | 1408 | 14 | 0 | 94% | 1 |
+| [47](https://youtube.com/shorts/rPlzBkmhGNw) | About 29 (by area: Russia 16.97 million km² ÷ Kenya 592,000 km²). | 12-07 09:17 | 1152 | 1194 |  | 1203 | 3 | 5 | 83% | 0 |
+| [46](https://youtube.com/shorts/6tg-eCE7-yw) | It would stretch from DR Congo to Angola — about 2,000 km. | 12-07 03:15 | 1202 | 1237 |  | 1244 | 6 | 1 | 92% | 1 |
+| [45](https://youtube.com/shorts/SbFi4q-0shE) | India is about 1.2× bigger (3.15 million km² vs 2.72 million km²). | 12-06 09:16 | 3059 | 3108 |  | 3120 | 12 | 3 | 85% | 1 |
 | [44](https://youtube.com/shorts/rIGkihlB1OU) | About 4 (by area: Afghanistan 642,000 km² ÷ Michigan 146,000 km²). | 12-05 21:15 | 1264 | 1347 |  | 1364 | 12 | 2 | 86% | 0 |
-| [43](https://youtube.com/shorts/Z4krj1r0odo) | It would stretch from Libya to Zambia — about 4,200 km. | 12-05 09:15 | 2997 | 3099 |  | 3110 | 9 | 0 | 97% | 1 |
-| [42](https://youtube.com/shorts/dCvjYjK1tf8) | Norway. It's about 387,000 km², about the same size as Zimbabwe (389,000 km²). | 12-04 21:15 | 1929 | 2065 |  | 2074 | 10 | 0 | 95% | 0 |
-| [41](https://youtube.com/shorts/6cpJKTFDwG0) | It would stretch from Iran to Saudi Arabia — about 2,000 km. | 12-04 09:40 | 1518 | 2010 |  | 2014 | 7 | 0 | 95% | 1 |
-| [40](https://youtube.com/shorts/pPX1VQL2J7A) | About 350 (by area: Russia 16.97 million km² ÷ Dominican Republic 48,000 km²). | 12-03 21:19 | 1147 | 1218 |  | 1224 | 12 | 5 | 71% | 1 |
+| [43](https://youtube.com/shorts/Z4krj1r0odo) | It would stretch from Libya to Zambia — about 4,200 km. | 12-05 09:15 | 2997 | 3099 |  | 3112 | 9 | 0 | 97% | 1 |
+| [42](https://youtube.com/shorts/dCvjYjK1tf8) | Norway. It's about 387,000 km², about the same size as Zimbabwe (389,000 km²). | 12-04 21:15 | 1929 | 2065 |  | 2074 | 10 | 0 | 94% | 0 |
+| [41](https://youtube.com/shorts/6cpJKTFDwG0) | It would stretch from Iran to Saudi Arabia — about 2,000 km. | 12-04 09:40 | 1518 | 2010 | 2014 | 2014 | 7 | 0 | 95% | 1 |
+| [40](https://youtube.com/shorts/pPX1VQL2J7A) | About 350 (by area: Russia 16.97 million km² ÷ Dominican Republic 48,000 km²). | 12-03 21:19 | 1147 | 1218 | 1224 | 1224 | 12 | 5 | 71% | 1 |
 | [39](https://youtube.com/shorts/YbTNnlHFgPI) | It would stretch from Ethiopia to Angola — about 3,100 km. | 12-03 09:21 | 2476 | 2657 | 2671 | 2671 | 6 | 3 | 104% | 1 |
 | [38](https://youtube.com/shorts/_1KIwVJBczo) | Japan is about 1.1× bigger (370,000 km² vs 328,000 km²). | 12-02 21:16 | 1183 | 1258 | 1274 | 1274 | 13 | 1 | 88% | 0 |
 | [37](https://youtube.com/shorts/mvh5JiH278A) | About 7 (by area: Cameroon 464,000 km² ÷ Latvia 65,000 km²). | 12-02 09:16 | 1194 | 1242 | 1289 | 1291 | 14 | 7 | 92% | 0 |
 | [36](https://youtube.com/shorts/WFdVbRqAfUY) | It would stretch from Brazil to Bolivia — about 2,000 km. | 12-01 21:15 | 1368 | 1437 | 1457 | 1459 | 14 | 1 | 99% | 0 |
 | [35](https://youtube.com/shorts/WqnRRcURSzg) | Spain. It's about the same size as Thailand (507,000 km²). | 12-01 09:16 | 1641 | 1781 | 1794 | 1796 | 18 | 1 | 96% | 1 |
-| [34](https://youtube.com/shorts/WG2QrfkTT44) | Australia is bigger: Rhea's whole surface is about 7.3 million km², Australia is about 7.7 million km² (Australia is 106% of Rhea's surface). | 11-30 21:25 | 1095 | 1132 | 1151 | 1155 | 16 | 0 | 64% | 2 |
+| [34](https://youtube.com/shorts/WG2QrfkTT44) | Australia is bigger: Rhea's whole surface is about 7.3 million km², Australia is about 7.7 million km² (Australia is 106% of Rhea's surface). | 11-30 21:25 | 1095 | 1132 | 1151 | 1155 | 16 | 0 | 63% | 2 |
 | [33](https://youtube.com/shorts/3R_6r0r0Slg) | About 8 (by area: Mongolia 1.56 million km² ÷ Belarus 208,000 km²). | 11-30 09:24 | 2362 | 2467 | 2489 | 2495 | 18 | 8 | 90% | 3 |
 | [32](https://youtube.com/shorts/9q48lOzCQc0) | It would stretch from Latvia to France — about 2,000 km. | 11-29 21:24 | 1607 | 1624 | 1638 | 1642 | 12 | 1 | 98% | 0 |
-| [31](https://youtube.com/shorts/aYzdAi0xm4o) | Mexico is about 1.1× bigger (1.96 million km² vs 1.86 million km²). | 11-29 09:25 | 2263 | 2689 | 2715 | 2722 | 11 | 0 | 89% | 0 |
+| [31](https://youtube.com/shorts/aYzdAi0xm4o) | Mexico is about 1.1× bigger (1.96 million km² vs 1.86 million km²). | 11-29 09:25 | 2263 | 2689 | 2715 | 2725 | 11 | 0 | 89% | 0 |
 | [30](https://youtube.com/shorts/9qGe0b8zbJ8) | About 18 (by area: Zambia 753,000 km² ÷ Denmark 43,000 km²). | 11-28 21:25 | 1235 | 1301 | 1445 | 1496 | 13 | 2 | 76% | 3 |
 | [29](https://youtube.com/shorts/CdmN7J2hljs) | It would stretch from Iran to Ethiopia — about 3,100 km. | 11-28 09:24 | 1841 | 1887 | 1920 | 1933 | 3 | 0 | 138% | 0 |
 | [28](https://youtube.com/shorts/dBL_pOnGjnQ) | Bangladesh. It's about the same size as Greece (135,000 km²). | 11-27 21:24 | 1916 | 2087 | 2104 | 2112 | 17 | 0 | 85% | 0 |
 | [27](https://youtube.com/shorts/cXo6TBpayYE) | It would stretch from Chad to DR Congo — about 1,800 km. | 11-27 09:25 | 1339 | 1557 | 1632 | 1643 | 13 | 0 | 97% | 0 |
-| [26](https://youtube.com/shorts/kqDDQGRR9vY) | It would stretch from Norway to Libya — about 4,300 km. | 11-26 21:24 | 1947 | 2187 | 2217 | 2228 | 9 | 3 | 111% | 2 |
+| [26](https://youtube.com/shorts/kqDDQGRR9vY) | It would stretch from Norway to Libya — about 4,300 km. | 11-26 21:24 | 1947 | 2187 | 2217 | 2229 | 9 | 3 | 111% | 2 |
 | [25](https://youtube.com/shorts/P74CoD1csDA) | About 4 (by area: Ecuador 255,000 km² ÷ Ireland 69,000 km²). | 11-26 09:24 | 1546 | 1623 | 1644 | 1650 | 16 | 2 | 120% | 0 |
 | [24](https://youtube.com/shorts/IQwfGcQsOkU) | It would stretch from Turkey to Ethiopia — about 3,700 km. | 11-25 21:24 | 1718 | 1800 | 1838 | 1847 | 13 | 1 | 94% | 1 |
 | [23](https://youtube.com/shorts/-X5-3TppXO8) | UK is about 2.2× bigger (241,000 km² vs 109,000 km²). | 11-25 09:25 | 1497 | 1518 | 1538 | 1543 | 12 | 0 | 105% | 0 |
-| [22](https://youtube.com/shorts/ddi3lqv5VCE) | About 5 (by area: Mongolia 1.56 million km² ÷ Vietnam 328,000 km²). | 11-24 21:25 | 1575 | 1968 | 1996 | 2005 | 12 | 1 | 85% | 0 |
+| [22](https://youtube.com/shorts/ddi3lqv5VCE) | About 5 (by area: Mongolia 1.56 million km² ÷ Vietnam 328,000 km²). | 11-24 21:25 | 1575 | 1968 | 1996 | 2007 | 12 | 1 | 85% | 0 |
 | [21](https://youtube.com/shorts/LONjkoLLbv8) | Vietnam. It's about the same size as Finland (328,000 km²). | 11-24 10:24 | 1991 | 2107 | 2130 | 2144 | 12 | 6 | 192% | 1 |
 | [20](https://youtube.com/shorts/8Ucf1t1Opz0) | Pluto is bigger: Pluto's whole surface is about 17.7 million km², Russia is about 17.1 million km² (Russia fills 96% of Pluto's surface). | 11-23 12:25 | 1043 | 1260 | 1267 | 1285 | 14 | 2 | 67% | 2 |
 | [19](https://youtube.com/shorts/4ugozYe5xJw) | About 129 (by area: Brazil 8.47 million km² ÷ Sri Lanka 66,000 km²). | 11-23 09:27 | 1986 | 2381 | 2394 | 2415 | 32 | 1 | 82% | 0 |
@@ -210,7 +215,7 @@ YouTube Data API の1日の枠は、太平洋時間の0時(日本時間の17時�
 | [12](https://youtube.com/shorts/uJ3qtY3mS48) | Cuba. It's about the same size as Iceland (109,000 km²). | 11-19 19:41 | 1401 | 1667 | 1722 | 1731 | 19 | 3 | 84% | 3 |
 | [11](https://youtube.com/shorts/EoElkODUjUQ) | Australia is wider: Io is about 3,600 km across, Australia about 4,000 km wide. | 11-19 12:24 | 1296 | 1564 | 1590 | 1601 | 20 | 1 | 80% | 1 |
 | [10](https://youtube.com/shorts/tfvG67EExbE) | It would stretch from Mali to Kenya — about 5,300 km. | 11-18 19:24 | 2056 | 3073 | 3228 | 3245 | 17 | 3 | 98% | 0 |
-| [9](https://youtube.com/shorts/_qn2T48a3Ro) | About 12 (by area: Greenland 2.17 million km² ÷ Cambodia 181,000 km²). | 11-18 12:24 | 1341 | 1647 | 1693 | 1710 | 15 | 2 | 90% | 0 |
+| [9](https://youtube.com/shorts/_qn2T48a3Ro) | About 12 (by area: Greenland 2.17 million km² ÷ Cambodia 181,000 km²). | 11-18 12:24 | 1341 | 1647 | 1693 | 1711 | 15 | 2 | 90% | 0 |
 | [8](https://youtube.com/shorts/aNsHLSpZX4A) | Venezuela is about 2.4× bigger (910,000 km² vs 387,000 km²). | 11-17 19:24 | 1292 | 1533 | 1562 | 1581 | 14 | 1 | 90% | 0 |
 | [7](https://youtube.com/shorts/JqzVSUUZGdQ) | Austria is wider: Vesta is about 530 km across, Austria about 570 km wide. | 11-17 12:25 | 1398 | 1494 | 1518 | 1545 | 11 | 1 | 82% | 0 |
 | [6](https://youtube.com/shorts/jtIlgyQUy74) | It would stretch from Iran to Libya — about 4,100 km. | 11-16 19:25 | 1692 | 1952 | 1988 | 2015 | 14 | 2 | 100% | 0 |
