@@ -247,5 +247,25 @@
     "added": "2026-12-08",
     "done": 54,
     "video_id": "3yXd4FEuWz0"
+  },
+  {
+    "id": 22,
+    "countries": [
+      "Alaska",
+      "Hawaii"
+    ],
+    "format": "fit",
+    "note": "#53 のコメント(「Alaska and hawaii」。陸地の面積で約89個。地図では約440倍に見える)",
+    "added": "2026-12-11"
+  },
+  {
+    "id": 23,
+    "countries": [
+      "Mongolia",
+      "Iceland"
+    ],
+    "format": "fit",
+    "note": "#52 のコメント(「Iceland or Mongolia」。約15個。地図では約6倍にしか見えない)",
+    "added": "2026-12-11"
   }
 ]
