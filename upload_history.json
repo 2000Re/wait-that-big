@@ -1005,5 +1005,23 @@
     "video_id": "ML3QGwAIVQk",
     "privacy": "public",
     "uploaded_at": "2026-12-11T00:17:12+00:00"
+  },
+  {
+    "number": 56,
+    "key": "shape:Kazakhstan",
+    "format": "shape",
+    "category": null,
+    "countries": [
+      "Kazakhstan"
+    ],
+    "date": "2026-12-12",
+    "title": "[56] This country is 2.72 million km². Can you name it? 🌍",
+    "title_style": "shape_area",
+    "ending": "short_tail",
+    "teaser": null,
+    "answer": "Kazakhstan. It's about 2.72 million km², about the same size as Argentina (2.78 million km²).",
+    "video_id": "9TzyPYnUGM0",
+    "privacy": "public",
+    "uploaded_at": "2026-12-11T18:15:57+00:00"
   }
 ]
