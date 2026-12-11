@@ -996,5 +996,25 @@
    "29.92 million km² ÷ 2.17 million km² ≈ 14"
   ],
   "image": "img/54-how-many-greenlands-fit-inside-africa.jpg"
+ },
+ {
+  "number": 55,
+  "slug": "55-which-country-does-this-chicago-bike-route-draw",
+  "format": "route",
+  "video_id": "ML3QGwAIVQk",
+  "uploaded_at": "2026-12-11T00:17:12+00:00",
+  "question": "Which country does this Chicago bike route draw?",
+  "choices": [
+   "Vietnam",
+   "South Africa",
+   "Thailand"
+  ],
+  "answer": 2,
+  "result": "It's Thailand!",
+  "details": [
+   "43.5 km of real streets in Chicago",
+   "About 4 hours by bike (router estimate)"
+  ],
+  "image": "img/55-which-country-does-this-chicago-bike-route-draw.jpg"
  }
 ]
