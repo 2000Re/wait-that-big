@@ -182,6 +182,16 @@ def find(key):
     raise SystemExit(f"お題が見つかりません: {key}")
 
 
+def request_today(history, now):
+    """今日(日本時間)すでにリクエストの回を投稿したか。requests.json の done(回の番号)で見る。"""
+    done = {r.get("done") for r in R.load() if r.get("done")}
+    for h in history:
+        if h.get("number") in done and h.get("uploaded_at"):
+            if datetime.fromisoformat(h["uploaded_at"]).astimezone(TZ).date() == now.date():
+                return True
+    return False
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--history", default="upload_history.json")
@@ -198,21 +208,25 @@ def main():
     number = max([h["number"] for h in history], default=0) + 1
     now = datetime.now(TZ)
     fmt = K.next_format(history) if args.format == "auto" else args.format
+    pick = R.pick
+    if args.format == "auto" and not args.key and request_today(history, now):
+        # 2026-12-12〜 リクエストの回は1日1本まで(ユーザーの判断、案A)。12/6 から空いた枠をリクエストに回したら、
+        # 12本中8本がリクエストか日本の回になり、大きく伸びる回が出なくなった
+        print("今日はもうリクエストの回を出したので、ふつうの回にします")
+        pick = lambda fmt, history: (None, None)    # noqa: E731
     if fmt == "route" and args.format == "auto" and not args.key:
         # 2026-12-06〜 まだ出していない視聴者のリクエストがあれば、ルートアートの枠をそのリクエストの形式に回す
         # (ユーザーの判断: 「ルートアートはあとででも構わない」。比べっこの枠が少なく、リクエストが1か月以上待っていたため)
         waiting = []
         for f in ("compare", "fit", "overlay", "shape"):
-            c_r, r_r = R.pick(f, history)
+            c_r, r_r = pick(f, history)
             if c_r:
                 waiting.append(((not r_r.get("priority"), r_r.get("id", 0)), f))
         if waiting:
             fmt = min(waiting)[1]
             print(f"ルートアートの枠を、待っているリクエストの {fmt} に回します")
-    if fmt == "overlay" and args.format == "auto" and not args.key and R.pick("compare", history)[0]:
-        # 比べっこのリクエストが待っていれば、重ね合わせ(いちばん多い形式)の枠も比べっこに回す(2026-12-06〜)
-        fmt = "compare"
-        print("重ね合わせの枠を、待っている比べっこのリクエストに回します")
+    # 重ね合わせの枠を比べっこのリクエストに回すのは 2026-12-12 にやめた(案A)。重ね合わせはいちばん強い形式なので、
+    # ふつうの回に戻す(2026-12-06〜12-11 は回していた)
     rng = random.Random(f"{now.date()}:{number}")
     tts = M.make_tts(args.tts)
 
@@ -226,7 +240,7 @@ def main():
         rest = teaser[4] - 1
         M.OVERLAY = teaser_overlay(teaser[0], teaser[3], teaser[4])
     if not args.key and args.format == "auto":
-        c_req, req = R.pick(fmt, history)
+        c_req, req = pick(fmt, history)
         if c_req:
             print(f"リクエスト #{req['id']}: {req['countries']} → {c_req['key']}")
     for _ in range(6):

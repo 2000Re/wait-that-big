@@ -450,7 +450,12 @@ def cycle_format(history, number=None):
 # 視聴者の多い国(2026-11-26 の stats.md: アメリカ 52%・インドネシア 14%・フィリピン 10%・インド 10%)。
 # その国(や隣の国)が出る回は、その国の視聴者が集まる(#10 インドネシア → インドネシア 56%、#19 スリランカ → インド 61%)
 # ので、出る回の得点を少し上げる。同じ国が続かない決まり(recent・OFTEN_*)はそのまま
-AUDIENCE_BOOST = {"Indonesia": 1.6, "Philippines": 1.6, "India": 1.4}
+# 2026-11-26〜12-11 は Indonesia 1.6・Philippines 1.6・India 1.4。2026-12-12〜 もっと強く(ユーザーの判断、案B)。12/6 以降、視聴者の多い国が入らない回が続き、1日目の再生数が
+# どれも 845〜1,349 回で止まった。それまでの1日目の中央値: メキシコ 2,263・インドネシア 2,259・インド 2,159・
+# カナダ 2,552(全体 1,497、日本 1,285)。#45 カザフスタンとインドは 3,059 回で、見た人の 83% がインド
+AUDIENCE_BOOST = {"Indonesia": 2.0, "Philippines": 2.0, "India": 2.0, "Mexico": 1.6, "Brazil": 1.3, "Canada": 1.3}
+# 視聴者の多い国は、直近 OFTEN_WINDOW 本に OFTEN_MAX 回ではなく、この回数まで出してよい(2026-12-12〜)
+AUDIENCE_OFTEN_MAX = 3
 # 2026-11-26 に足した国(なじみの薄い国も多い)。お題の候補の2/3を占めるので、出る割合を少し抑える。
 # リクエストで指定されたときは、この重みは関係なく出る(viewer_requests.py)
 NEWER = {"Belarus", "Latvia", "Lithuania", "Estonia", "Hungary", "Czechia", "Slovakia", "Bulgaria", "Croatia", "Cameroon",
@@ -470,7 +475,8 @@ OFTEN_MAX = 2
 # 形式は CYCLE のままで、日本のお題がある形式(fit・overlay・compare)の回だけ。直近 JAPAN_EVERY - 1 本に
 # 日本が出ていなければ、その回を日本の回にする。日本のお題を出し終えたら、ふつうの回だけに戻る
 JAPAN = "Japan"
-JAPAN_EVERY = 4
+# 2026-11-28〜12-11 は4本に1本。2026-12-12〜 8本に1本へ減らす(案B)。日本の回6本の1日目の中央値は 1,285 回で、全体(1,497)より低い
+JAPAN_EVERY = 8
 JAPAN_FORMATS = {"fit", "overlay", "compare"}
 
 
@@ -491,7 +497,8 @@ def choose(fmt, history, seed, top=40, recent=4):
         avoid |= shown_in(h)
     seen = Counter(n for h in history[-OFTEN_WINDOW:] for n in shown_in(h))
     regions = {r[0] for r in REGIONS}          # 行き先の地域は4つしかないので、この条件の対象にしない
-    avoid |= {n for n, k in seen.items() if k >= OFTEN_MAX and n not in regions}
+    avoid |= {n for n, k in seen.items()
+              if k >= (AUDIENCE_OFTEN_MAX if n in AUDIENCE_BOOST else OFTEN_MAX) and n not in regions}
     cands = [c for c in CANDIDATES[fmt]() if c["key"] not in used]
     for c in cands:                  # 視聴者の多い国が出るお題を少し多めに(AUDIENCE_BOOST)
         boost = max([AUDIENCE_BOOST.get(n, 1.0) for n in countries_of(c)] or [1.0])
