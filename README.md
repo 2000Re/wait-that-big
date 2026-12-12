@@ -200,8 +200,14 @@ Shorts は最後まで見られると頭からくり返される。くり返し�
 0. **準備(1回だけ)**: コメントは API キーで読む(投稿用のトークンではコメントを読めない)。Google Cloud Console
    (このチャンネルのプロジェクト)の「認証情報」→「認証情報を作成」→「API キー」で新しいキーを作り、「API の制限」で
    **YouTube Data API v3 だけ**に制限する。GitHub の Secrets に `YT_API_KEY` として登録する
-1. **候補を見る**: `.github/workflows/requests.yml` が毎日(07:41 JST ごろ)`scan_requests.py` を動かし、最近30本の
+1. **候補を見る**: `.github/workflows/requests.yml` が毎日 0:03(日本時間)に `scan_requests.py` を動かし、最近30本の
    コメントから国の名前を拾って [`requests_candidates.md`](requests_candidates.md) を作り直す。その動画に出てきた国は数えない。
+   時刻どおりに動かすには **cron-job.org** から起動する(2026-12-12〜。GitHub の `schedule` は半日近く遅れる日がある。
+   `schedule` は起動されなかった日の予備として残す。2回動いても候補を作り直すだけ):
+   - URL: `https://api.github.com/repos/2000Re/wait-that-big/actions/workflows/requests.yml/dispatches`(POST)
+   - ヘッダー: 投稿(post.yml)の起動と同じ `Authorization`・`Accept`
+   - 本文: `{"ref":"main"}`
+   - 時刻: 毎日 **0:03**(cron 式 `3 0 * * *`、タイムゾーン Asia/Tokyo)
    公開のリポジトリなので、コメントの本文と書いた人の名前は残さない(国の名前・件数・どの回か・出せる形式だけ)
 2. **出すものを選ぶ**: `requests.json` に書き足す(GitHub の画面で編集してよい)。例:
    ```json
