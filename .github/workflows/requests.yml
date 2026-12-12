@@ -1,10 +1,12 @@
 name: requests
 
 # 毎日1回、最近の動画のコメントから国の名前を拾い、requests_candidates.md(リクエストの候補)を作り直す。
-# 投稿そのものではないので、数時間遅れてもかまわない GitHub の schedule で動かす(時刻は UTC。07:41 JST ごろ)
+# 毎日 0:03(日本時間)に動かす(2026-12-12〜、ユーザーの判断)。GitHub の schedule は数時間〜半日遅れる
+# (12/10〜12/12 は 19:48〜20:58 に動き、19:13 の毎日の報告に間に合わなかった)ので、時刻どおりに動かすには
+# cron-job.org から workflow_dispatch で起動する(README の「候補を見る」)。schedule は起動されなかった日の予備
 on:
   schedule:
-    - cron: "41 22 * * *"
+    - cron: "3 15 * * *"      # 0:03 JST(UTC)
   workflow_dispatch:
 
 concurrency:
