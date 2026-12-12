@@ -1036,5 +1036,20 @@
    "About the same size as Argentina (2.78 million km²)"
   ],
   "image": "img/56-which-country-is-this.jpg"
+ },
+ {
+  "number": 57,
+  "slug": "57-what-if-philippines-were-in-south-america",
+  "format": "overlay",
+  "video_id": "HB2DC8zxGHg",
+  "uploaded_at": "2026-12-12T00:16:09+00:00",
+  "question": "What if Philippines were in South America?",
+  "choices": [],
+  "answer": null,
+  "result": "Philippines would stretch from Brazil to Bolivia.",
+  "details": [
+   "About 1,800 km from end to end"
+  ],
+  "image": "img/57-what-if-philippines-were-in-south-america.jpg"
  }
 ]
